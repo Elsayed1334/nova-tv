@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nova TV — قنوات مباشرة مجانية</title>
+<meta name="description" content="شاهد القنوات المفتوحة والرسمية مباشرة: أخبار، وثائقية، دينية، أطفال، رياضة، أفلام ومنوعات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo">📡</span>
+    <div>
+      <div class="brand-name">Nova <span>TV</span></div>
+      <div class="brand-sub">قنوات مباشرة مجانية ورسمية</div>
+    </div>
+  </div>
+</header>
+<nav class="cats" id="cats"></nav>
+<main class="grid" id="grid"></main>
+<footer class="foot">كل القنوات بث مجاني رسمي من مصادرها — Nova TV</footer>
+
+<div class="overlay" id="overlay">
+  <div class="player-box">
+    <div class="player-head">
+      <div>
+        <div class="player-name" id="playName"></div>
+        <div class="player-cat" id="playCat"></div>
+      </div>
+      <button class="close" id="closeBtn" aria-label="إغلاق">✕</button>
+    </div>
+    <video id="player" playsinline controls></video>
+    <div class="play-err" id="playErr">⚠ البث مش متاح دلوقتي — جرّب قناة تانية أو ارجع بعدين</div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
