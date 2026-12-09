@@ -32,3 +32,4 @@ body{background:radial-gradient(1200px 600px at 80% -10%,#1a1440 0%,var(--bg) 55
 #player{width:100%;aspect-ratio:16/9;background:#000;display:block}
 .play-err{display:none;text-align:center;color:#ffb3b3;font-size:14px;padding:10px}
 @media (min-width:640px){ .grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))} }
+.card-ds{font-size:10px;color:var(--dim);text-align:center;opacity:.85;line-height:1.4}
