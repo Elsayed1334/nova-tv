@@ -8,7 +8,7 @@ EG=re.compile(r'مصر|ماسبيرو|القاهرة والناس|إكسترا �
 items=[]
 for c in CH:
     if c['cat'] in ('مصرية','مصرية بث رسمي') or EG.search(c['name']):
-        items.append({'name':c['name'],'url':c['url'],'ic':c.get('ic','📺'),'desc':c.get('desc',''),'type':TYPE.get(c['name'],'منوعات'),'warn':1 if c.get('warn') else 0})
+        items.append({'name':c['name'],'url':c.get('url') or '','yt':c.get('yt') or '','ytch':c.get('ytch') or '','ic':c.get('ic','📺'),'desc':c.get('desc',''),'type':TYPE.get(c['name'],'منوعات'),'warn':1 if c.get('warn') else 0})
 ORDER=['أخبار','دراما','منوعات','دينية','قرآن','أطفال','رياضة','أفلام','موسيقى']
 items.sort(key=lambda x:(ORDER.index(x['type']) if x['type'] in ORDER else 99, x['name']))
 data=json.dumps(items,ensure_ascii=False)

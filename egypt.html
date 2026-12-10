@@ -14,6 +14,7 @@
 .eg-sec h2{font-size:18px;margin:6px 0 10px;color:#eaf7f1}
 .eg-sec h2 span{opacity:.6;font-size:13px;font-weight:400}
 .eg-note{max-width:1100px;margin:18px auto;padding:12px 16px;border-radius:12px;background:#12261f;color:#bfe6d5;font-size:13px;line-height:1.7}
+.ytframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000;display:block}
 .warn{display:inline-block;margin-top:6px;font-size:11px;color:#ffd479}
 </style>
 </head>
@@ -32,7 +33,7 @@
 </div></div>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
 <script>
-const EG=[{"name": "إكسترا نيوز", "url": "", "ic": "🇪🇬", "desc": "بث رسمي مباشر من إكسترا نيوز", "type": "أخبار", "warn": 0}, {"name": "الغد", "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8", "ic": "📰", "desc": "قناة الغد الإخبارية", "type": "أخبار", "warn": 0}, {"name": "MBC مصر دراما", "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8", "ic": "🎭", "desc": "⚠️ قد لا تعمل — دراما مصرية (جرّبها وقوللي)", "type": "دراما", "warn": 1}, {"name": "ماسبيرو دراما", "url": "", "ic": "🇪🇬", "desc": "بث رسمي مباشر — دراما التلفزيون المصري", "type": "دراما", "warn": 0}, {"name": "MBC مصر", "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8", "ic": "📺", "desc": "قناة MBC المصرية — دراما وبرامج", "type": "منوعات", "warn": 0}, {"name": "MBC مصر ٢", "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8", "ic": "📺", "desc": "⚠️ قد لا تعمل — محجوبة جغرافيًا من شبكة الفحص (جرّبها وقوللي)", "type": "منوعات", "warn": 1}, {"name": "MBC ١ مصر", "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8", "ic": "📺", "desc": "⚠️ قد لا تعمل — محجوبة جغرافيًا من شبكة الفحص (جرّبها وقوللي)", "type": "منوعات", "warn": 1}, {"name": "الحياة", "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8", "ic": "📺", "desc": "قناة الحياة المصرية", "type": "منوعات", "warn": 0}, {"name": "القاهرة والناس", "url": "", "ic": "📺", "desc": "قناة القاهرة والناس المصرية — برامج ومنوعات بث مباشر", "type": "منوعات", "warn": 0}, {"name": "القاهرة والناس ٢", "url": "", "ic": "📺", "desc": "القناة الثانية للقاهرة والناس بث مباشر", "type": "منوعات", "warn": 0}, {"name": "المحور", "url": "", "ic": "🇪🇬", "desc": "بث رسمي مباشر من قناة المحور", "type": "منوعات", "warn": 0}, {"name": "ماسبيرو زمان", "url": "", "ic": "📺", "desc": "كنوز التلفزيون المصري القديم — مسلسلات الزمن الجميل بث مباشر", "type": "منوعات", "warn": 0}, {"name": "وطن", "url": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8", "ic": "📺", "desc": "قناة وطن المصرية", "type": "منوعات", "warn": 0}, {"name": "ATV سات", "url": "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8", "ic": "⛪", "desc": "قناة قبطية مصرية — بث مباشر (مش ٢٤ ساعة)", "type": "دينية", "warn": 0}, {"name": "روتانا سينما مصر", "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8", "ic": "🎬", "desc": "⚠️ قد لا تعمل — أفلام مصرية (جرّبها وقوللي)", "type": "أفلام", "warn": 1}];
+const EG=[{"name": "إكسترا نيوز", "url": "", "yt": "", "ytch": "UC65F33K2cXk9hGDbOQYhTOw", "ic": "🇪🇬", "desc": "بث رسمي مباشر من إكسترا نيوز", "type": "أخبار", "warn": 0}, {"name": "الغد", "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8", "yt": "", "ytch": "", "ic": "📰", "desc": "قناة الغد الإخبارية", "type": "أخبار", "warn": 0}, {"name": "MBC مصر دراما", "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8", "yt": "", "ytch": "", "ic": "🎭", "desc": "⚠️ قد لا تعمل — دراما مصرية (جرّبها وقوللي)", "type": "دراما", "warn": 1}, {"name": "ماسبيرو دراما", "url": "", "yt": "", "ytch": "UCrIy5XTmRPwZPOlilXDWacA", "ic": "🇪🇬", "desc": "بث رسمي مباشر — دراما التلفزيون المصري", "type": "دراما", "warn": 0}, {"name": "MBC مصر", "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8", "yt": "", "ytch": "", "ic": "📺", "desc": "قناة MBC المصرية — دراما وبرامج", "type": "منوعات", "warn": 0}, {"name": "MBC مصر ٢", "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8", "yt": "", "ytch": "", "ic": "📺", "desc": "⚠️ قد لا تعمل — محجوبة جغرافيًا من شبكة الفحص (جرّبها وقوللي)", "type": "منوعات", "warn": 1}, {"name": "MBC ١ مصر", "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8", "yt": "", "ytch": "", "ic": "📺", "desc": "⚠️ قد لا تعمل — محجوبة جغرافيًا من شبكة الفحص (جرّبها وقوللي)", "type": "منوعات", "warn": 1}, {"name": "الحياة", "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8", "yt": "", "ytch": "", "ic": "📺", "desc": "قناة الحياة المصرية", "type": "منوعات", "warn": 0}, {"name": "القاهرة والناس", "url": "", "yt": "ENOR_-SUZkA", "ytch": "UCzWdc0aUo0IDk5ysLrt04hw", "ic": "📺", "desc": "قناة القاهرة والناس المصرية — برامج ومنوعات بث مباشر", "type": "منوعات", "warn": 0}, {"name": "القاهرة والناس ٢", "url": "", "yt": "RBYbt3n9Zs8", "ytch": "", "ic": "📺", "desc": "القناة الثانية للقاهرة والناس بث مباشر", "type": "منوعات", "warn": 0}, {"name": "المحور", "url": "", "yt": "", "ytch": "UCYoo3rvwB24q9_kRCgR897Q", "ic": "🇪🇬", "desc": "بث رسمي مباشر من قناة المحور", "type": "منوعات", "warn": 0}, {"name": "ماسبيرو زمان", "url": "", "yt": "RpOyP0JmtVs", "ytch": "", "ic": "📺", "desc": "كنوز التلفزيون المصري القديم — مسلسلات الزمن الجميل بث مباشر", "type": "منوعات", "warn": 0}, {"name": "وطن", "url": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8", "yt": "", "ytch": "", "ic": "📺", "desc": "قناة وطن المصرية", "type": "منوعات", "warn": 0}, {"name": "ATV سات", "url": "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8", "yt": "", "ytch": "", "ic": "⛪", "desc": "قناة قبطية مصرية — بث مباشر (مش ٢٤ ساعة)", "type": "دينية", "warn": 0}, {"name": "روتانا سينما مصر", "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8", "yt": "", "ytch": "", "ic": "🎬", "desc": "⚠️ قد لا تعمل — أفلام مصرية (جرّبها وقوللي)", "type": "أفلام", "warn": 1}];
 const ORDER=['أخبار','دراما','منوعات','دينية','قرآن','أطفال','رياضة','أفلام','موسيقى'];
 const byType={};
 EG.forEach(function(c){(byType[c.type]=byType[c.type]||[]).push(c)});
@@ -57,14 +58,23 @@ function play(c){
   document.getElementById('playCat').textContent=c.type;
   err.style.display='none'; overlay.classList.add('show');
   if(hls){hls.destroy();hls=null;}
-  video.removeAttribute('src');
+  const box=video.parentNode, oldf=box.querySelector('iframe'); if(oldf) oldf.remove();
+  video.removeAttribute('src'); video.style.display='';
+  if(c.yt||c.ytch){
+    video.style.display='none';
+    const f=document.createElement('iframe'); f.className='ytframe';
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.setAttribute('allowfullscreen','');
+    f.src=c.yt?('https://www.youtube.com/embed/'+c.yt+'?autoplay=1&rel=0'):('https://www.youtube.com/embed/live_stream?channel='+c.ytch+'&autoplay=1');
+    box.insertBefore(f,err); return;
+  }
   if(window.Hls&&Hls.isSupported()){
     hls=new Hls({manifestLoadingTimeOut:12000,fragLoadingTimeOut:15000});
     hls.on(Hls.Events.ERROR,function(e,d){ if(d.fatal){ err.style.display='block'; } });
     hls.loadSource(c.url); hls.attachMedia(video); video.play().catch(function(){});
   } else { video.src=c.url; video.play().catch(function(){err.style.display='block';}); }
 }
-document.getElementById('closeBtn').onclick=function(){ overlay.classList.remove('show'); if(hls){hls.destroy();hls=null;} video.pause(); };
+document.getElementById('closeBtn').onclick=function(){ overlay.classList.remove('show'); if(hls){hls.destroy();hls=null;} const f=video.parentNode.querySelector('iframe'); if(f) f.remove(); video.pause(); };
 </script>
 </body>
 </html>
