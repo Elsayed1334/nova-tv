@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مصر — قنوات مصرية مباشرة | Nova TV</title>
+<meta name="description" content="كل القنوات المصرية المباشرة في صفحة واحدة: أخبار، دراما، منوعات، دينية، أطفال، رياضة وأفلام.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=14">
+<style>
+.eg-head{max-width:1100px;margin:0 auto;padding:10px 16px}
+.eg-head a{color:#9fe3c2;text-decoration:none;font-weight:700}
+.eg-sec{max-width:1100px;margin:16px auto 4px;padding:0 12px}
+.eg-sec h2{font-size:18px;margin:6px 0 10px;color:#eaf7f1}
+.eg-sec h2 span{opacity:.6;font-size:13px;font-weight:400}
+.eg-note{max-width:1100px;margin:18px auto;padding:12px 16px;border-radius:12px;background:#12261f;color:#bfe6d5;font-size:13px;line-height:1.7}
+.warn{display:inline-block;margin-top:6px;font-size:11px;color:#ffd479}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo">EG</span>
+<div><div class="brand-name">مصر <span>Nova</span></div><div class="brand-sub">قنوات مصرية مباشرة مقسّمة بنوعها</div></div></div></header>
+<div class="eg-head"><a href="index.html">رجوع لكل القنوات</a></div>
+<div id="secs"></div>
+<div class="eg-note">القنوات المعلّمة بـ «قد لا تعمل» بترجّع حجب جغرافي من شبكة الفحص. جرّبها من السعودية وقوللي الشغال فأثبّته وأشيل العلامة. القنوات الكبيرة اللي مش موجودة (CBC، ON، DMC، صدى البلد، النهار، TeN، قنوات النيل) مالهاش بث عام مجاني رسمي.</div>
+<footer class="foot">كل القنوات بث مجاني رسمي من مصادرها — Nova TV</footer>
+<div class="overlay" id="overlay"><div class="player-box">
+<div class="player-head"><div><div class="player-name" id="playName"></div><div class="player-cat" id="playCat"></div></div>
+<button class="close" id="closeBtn" aria-label="إغلاق">X</button></div>
+<video id="player" playsinline controls></video>
+<div class="play-err" id="playErr">البث مش متاح دلوقتي — جرّب قناة تانية أو ارجع بعدين</div>
+</div></div>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+<script>
+const EG=__DATA__;
+const ORDER=['أخبار','دراما','منوعات','دينية','قرآن','أطفال','رياضة','أفلام','موسيقى'];
+const byType={};
+EG.forEach(function(c){(byType[c.type]=byType[c.type]||[]).push(c)});
+const secs=document.getElementById('secs');
+ORDER.forEach(function(t){
+  const list=byType[t]; if(!list||!list.length) return;
+  const sec=document.createElement('section'); sec.className='eg-sec';
+  sec.innerHTML='<h2>'+t+' <span>('+list.length+')</span></h2>';
+  const g=document.createElement('div'); g.className='grid';
+  list.forEach(function(c){
+    const b=document.createElement('button'); b.className='card'; b.type='button';
+    b.innerHTML='<div class="card-ic">'+c.ic+'</div><div class="card-name">'+c.name+'</div><div class="card-cat">'+t+'</div><div class="card-desc">'+c.desc+'</div>'+(c.warn?'<div class="warn">قد لا تعمل</div>':'');
+    b.onclick=function(){play(c)};
+    g.appendChild(b);
+  });
+  sec.appendChild(g); secs.appendChild(sec);
+});
+let hls=null;
+const overlay=document.getElementById('overlay'), video=document.getElementById('player'), err=document.getElementById('playErr');
+function play(c){
+  document.getElementById('playName').textContent=c.name;
+  document.getElementById('playCat').textContent=c.type;
+  err.style.display='none'; overlay.classList.add('show');
+  if(hls){hls.destroy();hls=null;}
+  video.removeAttribute('src');
+  if(window.Hls&&Hls.isSupported()){
+    hls=new Hls({manifestLoadingTimeOut:12000,fragLoadingTimeOut:15000});
+    hls.on(Hls.Events.ERROR,function(e,d){ if(d.fatal){ err.style.display='block'; } });
+    hls.loadSource(c.url); hls.attachMedia(video); video.play().catch(function(){});
+  } else { video.src=c.url; video.play().catch(function(){err.style.display='block';}); }
+}
+document.getElementById('closeBtn').onclick=function(){ overlay.classList.remove('show'); if(hls){hls.destroy();hls=null;} video.pause(); };
+</script>
+</body>
+</html>
