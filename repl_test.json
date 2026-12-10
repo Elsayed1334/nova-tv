@@ -1,0 +1,130 @@
+{
+ "قناة زاكروس الفضائية": {
+  "url": "https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8",
+  "ch": "Zagros TV",
+  "q": "1080p",
+  "streams": "h264,720,576;;;;h264,720,576",
+  "ref": null,
+  "ua": null
+ },
+ "Espansione Tv": {
+  "url": "https://b53136fc0d724da78cac7754d601393d.msvdn.net/live/S13070333/lgUidxJCmpO3/playlist.m3u8",
+  "ch": "Espansione TV",
+  "q": "576p",
+  "streams": "h264,1920,1080;;;;;;h264,1920,1080",
+  "ref": null,
+  "ua": null
+ },
+ "CGTN Français": {
+  "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+  "ch": "CGTN French",
+  "q": "1080p",
+  "streams": "h264,1920,1080;;h264,1920,1080",
+  "ref": null,
+  "ua": null
+ },
+ "ABC News Live": {
+  "url": "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8",
+  "ch": "ABC News Live",
+  "q": "720p",
+  "streams": "h264,640,360;;;;;;h264,640,360",
+  "ref": null,
+  "ua": null
+ },
+ "Anadolu Net TV": {
+  "url": "https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8",
+  "ch": "Anadolu Net TV",
+  "q": "1080p",
+  "streams": "h264,1280,720;;h264,1280,720",
+  "ref": null,
+  "ua": null
+ },
+ "A News": {
+  "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8",
+  "ch": "A News",
+  "q": "1080p",
+  "streams": "h264,1280,720;;h264,1280,720",
+  "ref": null,
+  "ua": null
+ },
+ "AVA Media": {
+  "url": "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8",
+  "ch": "AVA Media",
+  "q": "1080p",
+  "streams": "h264,1920,1080;;h264,1920,1080",
+  "ref": null,
+  "ua": null
+ },
+ "CNews": {
+  "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8",
+  "ch": "CNews",
+  "q": "720p",
+  "streams": "h264,960,540;;;;;h264,960,540",
+  "ref": null,
+  "ua": null
+ },
+ "Equidia": {
+  "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
+  "ch": "Equidia",
+  "q": "1080p",
+  "streams": "h264,1920,1080;;;;;;h264,1920,1080",
+  "ref": null,
+  "ua": null
+ },
+ "Eurosport 1": {
+  "url": "http://213.91.179.28:8000/play/a05y",
+  "ch": "Eurosport 1",
+  "q": null,
+  "streams": "h264,1920,1080;;h264,1920,1080",
+  "ref": null,
+  "ua": null
+ },
+ "Eurosport 2": {
+  "url": "http://213.91.179.28:8000/play/a04b",
+  "ch": "Eurosport 2",
+  "q": null,
+  "streams": "h264,1920,1080;;h264,1920,1080",
+  "ref": null,
+  "ua": null
+ },
+ "KRT": {
+  "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8",
+  "ch": "KRT",
+  "q": "1080p",
+  "streams": "h264,1920,1080;;h264,1920,1080",
+  "ref": null,
+  "ua": null
+ },
+ "كويت الأخبار": {
+  "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
+  "ch": "KTV News",
+  "q": "1080p",
+  "streams": "h264,426,240;;;;;h264,426,240",
+  "ref": null,
+  "ua": null
+ },
+ "Sozcu TV": {
+  "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8",
+  "ch": "Sozcu TV",
+  "q": "1080p",
+  "streams": "h264,1920,1080;;h264,1920,1080",
+  "ref": null,
+  "ua": null
+ },
+ "T18": {
+  "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8",
+  "ch": "T18",
+  "q": "1080p",
+  "streams": "h264,848,480;;;;;;h264,848,480",
+  "ref": null,
+  "ua": null
+ },
+ "Tivibu Spor": {
+  "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8",
+  "ch": "Tivibu Spor",
+  "q": "1080p",
+  "streams": "h264,1280,720;;h264,1280,720",
+  "ref": null,
+  "ua": null
+ }
+}
