@@ -1,0 +1,92 @@
+{
+ "محمد عبده": {
+  "url": "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8",
+  "ch": "Mohammed Abdo",
+  "q": "1080p"
+ },
+ "راشد الماجد": {
+  "url": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8",
+  "ch": "Rashid AlMajed",
+  "q": "1080p"
+ },
+ "عبدالمجيد عبدالله": {
+  "url": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
+  "ch": "Abdulmajeed Abdullah",
+  "q": "1080p"
+ },
+ "TRT EBA Ilkokul": {
+  "url": "https://tv-e-okul00.medya.trt.com.tr/master.m3u8",
+  "ch": "TRT EBA Ilkokul",
+  "q": "720p"
+ },
+ "TRT EBA Lise": {
+  "url": "https://tv-e-okul02.medya.trt.com.tr/master.m3u8",
+  "ch": "TRT EBA Lise",
+  "q": "720p"
+ },
+ "AVA Media": {
+  "url": "https://ava002.xyz/upload/images/1080.m3u8",
+  "ch": "AVA Media",
+  "q": "1080p"
+ },
+ "CNEWS PRIME": {
+  "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8",
+  "ch": "CNEWS PRIME",
+  "q": "1080p"
+ },
+ "Eurosport 1": {
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8",
+  "ch": "Eurosport 1",
+  "q": "1080p"
+ },
+ "Eurosport 2": {
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8",
+  "ch": "Eurosport 2",
+  "q": "1080p"
+ },
+ "Kral Pop TV": {
+  "url": "https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8",
+  "ch": "Kral Pop TV",
+  "q": "720p"
+ },
+ "کوردستان تیڤی": {
+  "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
+  "ch": "Kurdistan TV",
+  "q": "720p"
+ },
+ "San Marino RTV": {
+  "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/smil:ch-01.smil/chunklist.m3u8",
+  "ch": "San Marino RTV",
+  "q": "720p"
+ },
+ "San Marino RTV Sport": {
+  "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8",
+  "ch": "San Marino RTV Sport",
+  "q": "720p"
+ },
+ "Tele 1": {
+  "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
+  "ch": "Tele 1",
+  "q": "1080p"
+ },
+ "TGRT Belgesel": {
+  "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8",
+  "ch": "TGRT Belgesel",
+  "q": "576p"
+ },
+ "TRT 3": {
+  "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243",
+  "ch": "TRT 3",
+  "q": "1080p"
+ },
+ "tv9 Telemaremma": {
+  "url": "https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8",
+  "ch": "tv9 Telemaremma",
+  "q": "576p"
+ },
+ "قناة الوسط": {
+  "url": "https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8",
+  "ch": "Wasat TV",
+  "q": "1080p"
+ }
+}
