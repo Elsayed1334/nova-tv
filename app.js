@@ -122,7 +122,7 @@
         + '<a class="watch" href="' + official + '" target="_blank" rel="noopener">'
         + '<span class="watch-ico">▶</span><span><b>شوف البث الرسمي</b><small>بيفتح على يوتيوب — القناة الرسمية</small></span></a>'
         + '</div>';
-      html += '<div id="fallBox" hidden>' + (poster ? '<img class="fall-poster" src="' + esc(poster) + '" alt="">' : '') + videosBlock(c) + '</div>';
+      html += '<div id="fallBox" hidden>' + videosBlock(c) + '</div>';
       mNote.textContent = 'بنحاول نشغّل البث الرسمي جوه الصفحة — لو مش متاح، آخر الفيديوهات تحت.';
     } else {
       html += '<div class="nope">البث الرسمي مش متاح<br><small>القناة معروضة ببياناتها وترددها.</small></div>';
