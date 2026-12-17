@@ -76,35 +76,108 @@
     });
   }
 
+  var ytPromise = null;
+  function loadYT() {
+    if (window.YT && window.YT.Player) return Promise.resolve();
+    if (ytPromise) return ytPromise;
+    ytPromise = new Promise(function (res) {
+      var prev = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function () { if (prev) prev(); res(); };
+      var s = document.createElement('script');
+      s.src = 'https://www.youtube.com/iframe_api';
+      document.head.appendChild(s);
+      setTimeout(res, 6000); // never block the modal on the API
+    });
+    return ytPromise;
+  }
+
+  function posterOf(c) {
+    return (c.last && c.last[0]) ? 'https://i.ytimg.com/vi/' + encodeURIComponent(c.last[0].v) + '/mqdefault.jpg' : '';
+  }
+
+  function videosBlock(c) {
+    if (!c.last || !c.last.length) return '';
+    return '<h3 class="last-h">آخر فيديوهات ' + esc(c.n) + '</h3><div class="vids">'
+      + c.last.map(function (v) {
+          return '<a class="vid" href="https://www.youtube.com/watch?v=' + encodeURIComponent(v.v) + '" target="_blank" rel="noopener">'
+            + '<img loading="lazy" src="https://i.ytimg.com/vi/' + encodeURIComponent(v.v) + '/mqdefault.jpg" alt="">'
+            + '<span class="vid-t">' + esc(v.t) + '</span><span class="vid-d">' + esc(v.d) + '</span></a>';
+        }).join('') + '</div>';
+  }
+
   function open(c) {
     mName.textContent = c.n;
     mMeta.textContent = freqLine(c) + (c.co ? ' · ' + c.co : '');
-    var officialLive = 'https://www.youtube.com/channel/' + (c.y || '') + '/live';
+    mLink.href = c.y ? ('https://www.youtube.com/channel/' + c.y) : c.ls;
+    mLink.textContent = c.y ? 'القناة الرسمية على يوتيوب' : 'صفحة القناة على LyngSat';
+    var official = c.y ? 'https://www.youtube.com/channel/' + c.y + '/live' : '';
     var html = '';
-    if (c.y && c.lv === 'live' && c.vid && c.emb) {
-      html += '<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.vid) + '?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="' + esc(c.n) + '"></iframe></div>';
-      mNote.textContent = 'بث مباشر من القناة الرسمية على يوتيوب.';
-    } else if (c.y) {
-      html += '<a class="watch" href="' + officialLive + '" target="_blank" rel="noopener">'
-        + '<span class="watch-ico">▶</span><span><b>شوف البث الرسمي</b><small>بيفتح على يوتيوب — القناة الرسمية</small></span></a>';
-      mNote.textContent = 'القناة مش لايف دلوقتي — تحت آخر الفيديوهات من قناتها الرسمية.';
+    if (c.y) {
+      var poster = posterOf(c);
+      html += '<div id="liveBox">'
+        + '<div class="player" id="playerHost">'
+        + (poster ? '<img class="poster" src="' + esc(poster) + '" alt="">' : '')
+        + '<span class="pl-tag">بث رسمي</span>'
+        + '</div>'
+        + '<a class="watch" href="' + official + '" target="_blank" rel="noopener">'
+        + '<span class="watch-ico">▶</span><span><b>شوف البث الرسمي</b><small>بيفتح على يوتيوب — القناة الرسمية</small></span></a>'
+        + '</div>';
+      html += '<div id="fallBox" hidden>' + (poster ? '<img class="fall-poster" src="' + esc(poster) + '" alt="">' : '') + videosBlock(c) + '</div>';
+      mNote.textContent = 'بنحاول نشغّل البث الرسمي جوه الصفحة — لو مش متاح، آخر الفيديوهات تحت.';
     } else {
       html += '<div class="nope">البث الرسمي مش متاح<br><small>القناة معروضة ببياناتها وترددها.</small></div>';
       mNote.textContent = 'مفيش مصدر رسمي للقناة دي، فمفيش بلاير بديل.';
     }
-    if (c.last && c.last.length) {
-      html += '<h3 class="last-h">آخر فيديوهات ' + esc(c.n) + '</h3><div class="vids">'
-        + c.last.map(function (v) {
-            return '<a class="vid" href="https://www.youtube.com/watch?v=' + encodeURIComponent(v.v) + '" target="_blank" rel="noopener">'
-              + '<img loading="lazy" src="https://i.ytimg.com/vi/' + encodeURIComponent(v.v) + '/mqdefault.jpg" alt="">'
-              + '<span class="vid-t">' + esc(v.t) + '</span><span class="vid-d">' + esc(v.d) + '</span></a>';
-          }).join('') + '</div>';
-    }
     player.innerHTML = html;
     player.className = 'player-box';
-    mLink.href = c.y ? ('https://www.youtube.com/channel/' + c.y) : c.ls;
-    mLink.textContent = c.y ? 'القناة الرسمية على يوتيوب' : 'صفحة القناة على LyngSat';
     modal.hidden = false;
+    if (c.y) mountLive(c);
+  }
+
+  function mountLive(c) {
+    var host = document.getElementById('playerHost');
+    var fall = document.getElementById('fallBox');
+    var note = document.getElementById('mNote');
+    if (!host) return;
+    var settled = false, timer = null;
+    function useFallback(why) {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      host.innerHTML = '';
+      host.hidden = true;
+      fall.hidden = false;
+      note.textContent = why === 'embed'
+        ? 'القناة مش بتسمح بالعرض جوه مواقع تانية — استخدم زرار البث الرسمي، وتحت آخر الفيديوهات.'
+        : 'البث مش شغال دلوقتي جوه الصفحة — تحت آخر الفيديوهات وزرار البث الرسمي.';
+    }
+    timer = setTimeout(function () { useFallback('offline'); }, 8000);
+    var shownAt = Date.now();
+    function later(why) {
+      var wait = Math.max(0, 1400 - (Date.now() - shownAt));
+      setTimeout(function () { useFallback(why); }, wait);
+    }
+    loadYT().then(function () {
+      if (!window.YT || !window.YT.Player) { later('offline'); return; }
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/live_stream?channel=' + encodeURIComponent(c.y)
+        + '&autoplay=1&rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture';
+      iframe.setAttribute('allowfullscreen', '');
+      iframe.title = c.n;
+      host.appendChild(iframe);
+      try {
+        new window.YT.Player(iframe, {
+          events: {
+            onReady: function (e) { try { e.target.playVideo(); } catch (x) {} },
+            onStateChange: function (e) {
+              if (e.data === 1) { settled = true; clearTimeout(timer); var p = host.querySelector('.poster'); if (p) p.remove(); var t = host.querySelector('.pl-tag'); if (t) t.remove(); }
+            },
+            onError: function () { later('embed'); }
+          }
+        });
+      } catch (err) { later('embed'); }
+    });
   }
 
   function close() { modal.hidden = true; player.innerHTML = ''; }
