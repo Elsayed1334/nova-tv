@@ -78,22 +78,32 @@
 
   function open(c) {
     mName.textContent = c.n;
-    mMeta.textContent = freqLine(c) + ' · ' + (c.co || '');
+    mMeta.textContent = freqLine(c) + (c.co ? ' · ' + c.co : '');
+    var officialLive = 'https://www.youtube.com/channel/' + (c.y || '') + '/live';
+    var html = '';
+    if (c.y && c.lv === 'live' && c.vid && c.emb) {
+      html += '<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.vid) + '?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="' + esc(c.n) + '"></iframe></div>';
+      mNote.textContent = 'بث مباشر من القناة الرسمية على يوتيوب.';
+    } else if (c.y) {
+      html += '<a class="watch" href="' + officialLive + '" target="_blank" rel="noopener">'
+        + '<span class="watch-ico">▶</span><span><b>شوف البث الرسمي</b><small>بيفتح على يوتيوب — القناة الرسمية</small></span></a>';
+      mNote.textContent = 'القناة مش لايف دلوقتي — تحت آخر الفيديوهات من قناتها الرسمية.';
+    } else {
+      html += '<div class="nope">البث الرسمي مش متاح<br><small>القناة معروضة ببياناتها وترددها.</small></div>';
+      mNote.textContent = 'مفيش مصدر رسمي للقناة دي، فمفيش بلاير بديل.';
+    }
+    if (c.last && c.last.length) {
+      html += '<h3 class="last-h">آخر فيديوهات ' + esc(c.n) + '</h3><div class="vids">'
+        + c.last.map(function (v) {
+            return '<a class="vid" href="https://www.youtube.com/watch?v=' + encodeURIComponent(v.v) + '" target="_blank" rel="noopener">'
+              + '<img loading="lazy" src="https://i.ytimg.com/vi/' + encodeURIComponent(v.v) + '/mqdefault.jpg" alt="">'
+              + '<span class="vid-t">' + esc(v.t) + '</span><span class="vid-d">' + esc(v.d) + '</span></a>';
+          }).join('') + '</div>';
+    }
+    player.innerHTML = html;
+    player.className = 'player-box';
     mLink.href = c.y ? ('https://www.youtube.com/channel/' + c.y) : c.ls;
     mLink.textContent = c.y ? 'القناة الرسمية على يوتيوب' : 'صفحة القناة على LyngSat';
-    if (c.y && c.lv === 'live' && c.vid && c.emb) {
-      player.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.vid) + '?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="' + esc(c.n) + '"></iframe>';
-      mNote.textContent = 'بث مباشر من القناة الرسمية على يوتيوب.';
-    } else if (c.y && c.lv === 'live' && c.vid && !c.emb) {
-      player.innerHTML = '<div class="nope">البث شغال على يوتيوب بس القناة مانعة عرضه جوه مواقع تانية<br><small>افتحه من اللينك الرسمي تحت.</small></div>';
-      mNote.textContent = 'مش بنحط بلاير بديل — اللينك الرسمي تحت.';
-    } else if (c.y) {
-      player.innerHTML = '<div class="nope">القناة مش بتبث في اللحظة دي<br><small>ليها بث رسمي على يوتيوب، ارجع وقت البث.</small></div>';
-      mNote.textContent = 'البث الرسمي موجود بس القناة مش لايف دلوقتي.';
-    } else {
-      player.innerHTML = '<div class="nope">البث الرسمي مش متاح<br><small>القناة معروضة ببياناتها وترددها ولينك صفحتها الرسمية.</small></div>';
-      mNote.textContent = 'مفيش بث رسمي للقناة دي، فمش بنعرض بلاير بديل غير رسمي.';
-    }
     modal.hidden = false;
   }
 
