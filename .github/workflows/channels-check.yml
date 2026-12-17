@@ -14,6 +14,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check every official channel
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
         run: python3 tools/check_live.py channels.json
       - name: Commit refreshed live states + report
         run: |
