@@ -1,0 +1,82 @@
+# تقرير فحص قنوات Nova TV
+
+- إجمالي: 891
+- شغالة: 815
+- مش شغالة: 72
+- قناة رسمية مش بتبث دلوقتي: 4
+- مدة الفحص: 26 ثانية
+
+## مش شغالة
+
+- روتانا دراما (روتانا) — HTTP 403
+- روتانا خليجية (روتانا) — HTTP 403
+- روتانا كوميدي (روتانا) — HTTP 403
+- روتانا سينما مصر (روتانا) — HTTP 403
+- إذاعة جدة (منوعات) — HTTP 404
+- قطر ٢ (خليجية) — IncompleteRead
+- La7 (إيطالية) — HTTP 400
+- RadioItaliaTV (إيطالية) — HTTP 404
+- 111 Tv (إيطالية) — HTTP 404
+- Casa Sanremo Tv (إيطالية) — HTTP 404
+- Cusano Italia Tv (إيطالية) — HTTP 404
+- Entella Tv (إيطالية) — HTTP 404
+- Fascino Tv (إيطالية) — HTTP 404
+- Globus Television (إيطالية) — HTTP 404
+- Nuova Tv 1 (إيطالية) — HTTP 404
+- Peer Tv Alto Adige (إيطالية) — variant HTTP 200
+- Peer TV Südtirol (إيطالية) — variant HTTP 200
+- Radio Bruno Tv (إيطالية) — HTTP 404
+- Radio Libertà (إيطالية) — HTTP 404
+- Radio Norba Tv (إيطالية) — HTTP 404
+- Rete Mia (إيطالية) — URLError
+- Rete Oro Tv (إيطالية) — HTTP 404
+- Sienatv (إيطالية) — HTTP 404
+- Super Six (إيطالية) — URLError
+- TRL Tele Radio Leo (إيطالية) — URLError
+- TSN Tele Sondrio News (إيطالية) — HTTP 404
+- Tele Acras (إيطالية) — URLError
+- Tele Gela (إيطالية) — URLError
+- Tele Liguria Sud (إيطالية) — URLError
+- Tele Nord Genova (إيطالية) — URLError
+- Telecity Lombardia (إيطالية) — URLError
+- Telecity Piemonte (إيطالية) — URLError
+- Telecity Valle D'Aosta (إيطالية) — URLError
+- WLTV (إيطالية) — URLError
+- NBC News NOW (أخبار) — HTTP 400
+- TalkTV (أخبار) — HTTP 400
+- Peer TV South Tyrol (عالمية) — variant HTTP 200
+- ADN TV+ (فرنسية) — HTTP 400
+- Africa 24 Sport (فرنسية) — HTTP 302
+- Al-Jawadain TV (عراقية) — HTTP 404
+- قناة الرشيد الفضائية (عراقية) — HTTP 404
+- إذاعة الرياض (سعودية) — HTTP 404
+- ATV Alanya (تركية) — HTTP 404
+- BFM2 (فرنسية) — HTTP 400
+- DBM TV (فرنسية) — HTTP 302
+- Entella TV (إيطالية) — HTTP 404
+- Euronews French (فرنسية) — HTTP 400
+- Euronews Italian (فرنسية) — HTTP 400
+- Euronews Russian (فرنسية) — HTTP 404
+- Europe 1 TV (فرنسية) — HTTP 404
+- Generations TV (فرنسية) — HTTP 302
+- L'Equipe (فرنسية) — HTTP 400
+- Med.TV (أوروبية) — HTTP 400
+- mfm (لبنانية) — HTTP 503
+- OneFM (لبنانية) — HTTP 503
+- One TV (لبنانية) — HTTP 503
+- Puissance TV (فرنسية) — HTTP 302
+- RMC Decouverte (فرنسية) — HTTP 400
+- RMC Life (فرنسية) — HTTP 400
+- RMC Story (فرنسية) — HTTP 400
+- Saudia Radio (سعودية) — IncompleteRead
+- Sony One Blacklist (فرنسية) — HTTP 400
+- Sony One Favoris (فرنسية) — HTTP 400
+- Sony One Hits Action (فرنسية) — HTTP 400
+- Sony One Hits Comedie (فرنسية) — HTTP 400
+- UNews (لبنانية) — HTTP 404
+- RIK Sat (يونانية) — HTTP 401
+- Vergina (يونانية) — HTTP 404
+- Kriti 1 (يونانية) — HTTP 404
+- Omega Channel (قبرصي ٣٩) — HTTP 401
+- Sat 7 Arabic (قبرصي ٣٩) — IncompleteRead
+- Super Toons (بلغارية) — HTTP 400
