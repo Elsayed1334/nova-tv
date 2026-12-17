@@ -6,18 +6,43 @@ updates the "lv" field (live / offline) and writes tools/live-report.md with the
 and any channel that changed since the previous run.
 Exit code 0 always (a CI run must not fail just because a channel is offline).
 """
-import concurrent.futures, json, re, sys, time, urllib.request
+import concurrent.futures, json, os, re, sys, time, urllib.request
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
 
-KEY = "REDACTED"
+def innertube_key():
+    """YouTube's public web client key, read at runtime (env override allowed).
+
+    No key is stored in this repository.
+    """
+    key = os.environ.get("YT_API_KEY", "").strip()
+    if key:
+        return key
+    global _KEY_CACHE
+    if _KEY_CACHE:
+        return _KEY_CACHE
+    try:
+        r = urllib.request.Request("https://www.youtube.com/", headers={"User-Agent": UA})
+        html = urllib.request.urlopen(r, timeout=20).read().decode("utf-8", "ignore")
+        m = re.search(r'"INNERTUBE_API_KEY":"([\w-]+)"', html)
+        _KEY_CACHE = m.group(1) if m else ""
+    except Exception:
+        _KEY_CACHE = ""
+    return _KEY_CACHE
+
+_KEY_CACHE = ""
 
 def player(vid, embed=False):
+    if not innertube_key():
+        return "", False
     client = "WEB_EMBEDDED_PLAYER" if embed else "WEB"
     body = json.dumps({"context": {"client": {"clientName": client, "clientVersion": "2.20240101.00.00", "hl": "ar", "gl": "EG"}}, "videoId": vid}).encode()
-    req = urllib.request.Request("https://www.youtube.com/youtubei/v1/player?key=" + KEY, data=body,
+    req = urllib.request.Request("https://www.youtube.com/youtubei/v1/player?key=" + innertube_key(), data=body,
                                  headers={"User-Agent": UA, "Content-Type": "application/json"})
-    d = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+    try:
+        d = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+    except Exception:
+        return "", False
     st = d.get("playabilityStatus", {}).get("status")
     vd = d.get("videoDetails", {})
     live = bool(vd.get("isLive")) and bool(d.get("streamingData", {}).get("hlsManifestUrl"))
