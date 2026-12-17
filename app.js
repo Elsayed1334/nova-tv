@@ -81,14 +81,18 @@
     mMeta.textContent = freqLine(c) + ' · ' + (c.co || '');
     mLink.href = c.y ? ('https://www.youtube.com/channel/' + c.y) : c.ls;
     mLink.textContent = c.y ? 'القناة الرسمية على يوتيوب' : 'صفحة القناة على LyngSat';
-    if (c.y) {
-      player.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel=' + encodeURIComponent(c.y) + '&autoplay=1&rel=0" allow="autoplay; encrypted-media" allowfullscreen title="' + esc(c.n) + '"></iframe>';
-      mNote.textContent = c.lv === 'live'
-        ? 'البث من القناة الرسمية على يوتيوب — مباشر دلوقتي.'
-        : 'البث الرسمي متاح من قناة القناة على يوتيوب، لكن القناة مش بتبث في اللحظة دي. لو مفيش بث هيظهر إن البث غير متاح لحد ما تبدأ.';
+    if (c.y && c.lv === 'live' && c.vid && c.emb) {
+      player.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.vid) + '?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="' + esc(c.n) + '"></iframe>';
+      mNote.textContent = 'بث مباشر من القناة الرسمية على يوتيوب.';
+    } else if (c.y && c.lv === 'live' && c.vid && !c.emb) {
+      player.innerHTML = '<div class="nope">البث شغال على يوتيوب بس القناة مانعة عرضه جوه مواقع تانية<br><small>افتحه من اللينك الرسمي تحت.</small></div>';
+      mNote.textContent = 'مش بنحط بلاير بديل — اللينك الرسمي تحت.';
+    } else if (c.y) {
+      player.innerHTML = '<div class="nope">القناة مش بتبث في اللحظة دي<br><small>ليها بث رسمي على يوتيوب، ارجع وقت البث.</small></div>';
+      mNote.textContent = 'البث الرسمي موجود بس القناة مش لايف دلوقتي.';
     } else {
       player.innerHTML = '<div class="nope">البث الرسمي مش متاح<br><small>القناة معروضة ببياناتها وترددها ولينك صفحتها الرسمية.</small></div>';
-      mNote.textContent = 'مفيش بث رسمي متاح للقناة دي، فمش بنعرض بلاير بديل غير رسمي.';
+      mNote.textContent = 'مفيش بث رسمي للقناة دي، فمش بنعرض بلاير بديل غير رسمي.';
     }
     modal.hidden = false;
   }

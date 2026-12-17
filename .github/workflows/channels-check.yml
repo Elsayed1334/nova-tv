@@ -1,0 +1,24 @@
+name: Channel live check
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every official channel
+        run: python3 tools/check_live.py channels.json
+      - name: Commit refreshed live states + report
+        run: |
+          git config user.name "Nova TV bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add channels.json tools/live-report.md
+          git diff --quiet && echo "no change" || git commit -m "Refresh live status ($(date -u +%F' '%H:%M) UTC)"
+          git push
