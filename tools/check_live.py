@@ -10,23 +10,42 @@ import concurrent.futures, json, re, sys, time, urllib.request
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
 
+KEY = "REDACTED"
+
+def player(vid, embed=False):
+    client = "WEB_EMBEDDED_PLAYER" if embed else "WEB"
+    body = json.dumps({"context": {"client": {"clientName": client, "clientVersion": "2.20240101.00.00", "hl": "ar", "gl": "EG"}}, "videoId": vid}).encode()
+    req = urllib.request.Request("https://www.youtube.com/youtubei/v1/player?key=" + KEY, data=body,
+                                 headers={"User-Agent": UA, "Content-Type": "application/json"})
+    d = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+    st = d.get("playabilityStatus", {}).get("status")
+    vd = d.get("videoDetails", {})
+    live = bool(vd.get("isLive")) and bool(d.get("streamingData", {}).get("hlsManifestUrl"))
+    return st, live
+
 def live_state(cid):
-    """Return (state, current live video id, embeddable)."""
+    """(state, current live video id, embeddable) using YouTube's own player status."""
     try:
-        r = urllib.request.Request(f"https://www.youtube.com/channel/{cid}/live", headers={"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
+        r = urllib.request.Request(f"https://www.youtube.com/channel/{cid}/live",
+                                   headers={"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
         html = urllib.request.urlopen(r, timeout=20).read().decode("utf-8", "ignore")
     except Exception:
         return "unknown", "", False
-    is_live = ('"hlsManifestUrl"' in html or '"isLive":true' in html)
-    vid = ""
-    m = re.search(r'"videoDetails":\{"videoId":"([\w-]{11})"', html) or re.search(r'"canonicalBaseUrl":"/watch\?v=([\w-]{11})"', html)
-    if m:
-        vid = m.group(1)
-    if not vid:
-        m2 = re.search(r'"videoId":"([\w-]{11})"', html)
-        vid = m2.group(1) if m2 else ""
-    emb = '"playableInEmbed":true' in html
-    return ("live" if is_live else "offline"), vid, emb
+    m = re.search(r'"videoId":"([\w-]{11})"', html)
+    if not m:
+        return "offline", "", False
+    vid = m.group(1)
+    try:
+        st, live = player(vid)
+    except Exception:
+        return "unknown", "", False
+    if not live:
+        return "offline", "", False
+    try:
+        est, elive = player(vid, embed=True)
+    except Exception:
+        est, elive = "", False
+    return "live", vid, bool(elive and est == "OK")
 
 def main():
     path = sys.argv[1] if len(sys.argv) > 1 else "channels.json"

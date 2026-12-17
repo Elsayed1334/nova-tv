@@ -44,9 +44,9 @@
   }
 
   function card(c) {
-    var live = c.lv === 'live', offi = !!c.y;
-    var badge = live ? '<span class="b live">بث مباشر دلوقتي</span>'
-      : offi ? '<span class="b offi">بث رسمي</span>'
+    var live = c.lv === 'live' && c.emb, offi = !!c.y;
+    var badge = live ? '<span class="b live">بث مباشر متأكد</span>'
+      : offi ? '<span class="b offi">بث رسمي — افتح القناة</span>'
       : '<span class="b no">البث الرسمي مش متاح</span>';
     var av = c.av ? '<img class="av" loading="lazy" src="' + esc(c.av) + '" alt="">'
       : '<span class="av">' + esc(c.n.trim().charAt(0)) + '</span>';
@@ -62,7 +62,7 @@
     list.sort(function (a, b) { return (b.lv === 'live') - (a.lv === 'live') || (!!b.y) - (!!a.y) || a.n.localeCompare(b.n, 'ar'); });
     grid.innerHTML = list.slice(0, 240).map(card).join('');
     empty.hidden = list.length > 0;
-    var liveN = CH.filter(function (c) { return c.lv === 'live'; }).length,
+    var liveN = CH.filter(function (c) { return c.lv === 'live' && c.emb; }).length,
         offN = CH.filter(function (c) { return !!c.y; }).length;
     stats.innerHTML = 'الدليل فيه <b>' + CH.length + '</b> قناة · <b>' + offN + '</b> ليها بث رسمي · <b>' + liveN + '</b> بتبث دلوقتي'
       + (list.length !== CH.length ? ' · ظاهر <b>' + list.length + '</b>' : '');
