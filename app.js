@@ -46,7 +46,7 @@
   function card(c) {
     var live = c.lv === 'live' && c.emb, offi = !!c.y;
     var badge = live ? '<span class="b live">بث مباشر متأكد</span>'
-      : offi ? '<span class="b offi">بث رسمي — افتح القناة</span>'
+      : offi ? '<span class="b offi">بث رسمي</span>'
       : '<span class="b no">البث الرسمي مش متاح</span>';
     var av = c.av ? '<img class="av" loading="lazy" src="' + esc(c.av) + '" alt="">'
       : '<span class="av">' + esc(c.n.trim().charAt(0)) + '</span>';
