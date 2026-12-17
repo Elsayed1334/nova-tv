@@ -1,0 +1,6213 @@
+[
+ {
+  "name": "MBC ١ مصر",
+  "cat": "MBC",
+  "cand": null
+ },
+ {
+  "name": "MBC مصر ٢",
+  "cat": "MBC",
+  "cand": null
+ },
+ {
+  "name": "MBC مصر دراما",
+  "cat": "دراما",
+  "cand": {
+   "id": "UCtN7F7iZ7HFFpouJnvmaVBw",
+   "title": "mbc مصر دراما",
+   "verified": false
+  }
+ },
+ {
+  "name": "روتانا دراما",
+  "cat": "روتانا",
+  "cand": {
+   "id": "UC28EaC47Obm69CTthsGakoQ",
+   "title": "روتانا دراما",
+   "verified": false
+  }
+ },
+ {
+  "name": "روتانا خليجية",
+  "cat": "روتانا",
+  "cand": {
+   "id": "UCsVQJ4sjopcYEQHxWnS2Spg",
+   "title": "روتانا خليجية",
+   "verified": false
+  }
+ },
+ {
+  "name": "روتانا كوميدي",
+  "cat": "روتانا",
+  "cand": {
+   "id": "UCVAi7TejK_fNrtPPphzpF7w",
+   "title": "روتانا كوميدي",
+   "verified": false
+  }
+ },
+ {
+  "name": "روتانا سينما مصر",
+  "cat": "روتانا",
+  "cand": null
+ },
+ {
+  "name": "ATV سات",
+  "cat": "مصرية",
+  "cand": null
+ },
+ {
+  "name": "المعارف",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "وتر TV",
+  "cat": "فلسطينية",
+  "cand": null
+ },
+ {
+  "name": "الجزيرة",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "الجزيرة مباشر",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCJglAmqroi4G8WU3ToLWjUA",
+   "title": "الجزيرة مباشر",
+   "verified": false
+  }
+ },
+ {
+  "name": "سكاي نيوز عربية",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCIJXOvggjKtCagMfxvcCzAA",
+   "title": "سكاي نيوز عربية",
+   "verified": false
+  }
+ },
+ {
+  "name": "BBC عربي",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCiTBDO9g2P2gzrikLJBojTg",
+   "title": "BBC عربي",
+   "verified": false
+  }
+ },
+ {
+  "name": "فرانس ٢٤",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "الشرق للأخبار",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "العربية",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "الحدث",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "العربي",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "الشرق وثائقية",
+  "cat": "وثائقية",
+  "cand": {
+   "id": "UC9OtpEjYCs-7Sb9d-DlSNRA",
+   "title": "الشرق وثائقية",
+   "verified": false
+  }
+ },
+ {
+  "name": "أغابي",
+  "cat": "دينية",
+  "cand": {
+   "id": "UCog22uXt0hXTcr7PU6KUSjg",
+   "title": "أغابي +",
+   "verified": false
+  }
+ },
+ {
+  "name": "الاستقامة",
+  "cat": "دينية",
+  "cand": {
+   "id": "UCLiYZTCrGy4pxZPUaOpyUcQ",
+   "title": " الاستقامة ",
+   "verified": false
+  }
+ },
+ {
+  "name": "الفتح السنة",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "سبيستون",
+  "cat": "أطفال",
+  "cand": {
+   "id": "UCm6Ks51dHLaEPuabQwh9Bsg",
+   "title": "سبيستون  ",
+   "verified": false
+  }
+ },
+ {
+  "name": "كوجي",
+  "cat": "أطفال",
+  "cand": {
+   "id": "UCFA8bV8ib6vLQIHEoY67ZFw",
+   "title": "كوجي",
+   "verified": false
+  }
+ },
+ {
+  "name": "أطفال ومواهب",
+  "cat": "أطفال",
+  "cand": {
+   "id": "UCenKFBtwz7AQNva5WRu63Rw",
+   "title": "أطفال ومواهب",
+   "verified": false
+  }
+ },
+ {
+  "name": "الكويت سبورت بلس",
+  "cat": "رياضة",
+  "cand": null
+ },
+ {
+  "name": "عمان الرياضية",
+  "cat": "رياضة",
+  "cand": null
+ },
+ {
+  "name": "الأردن الرياضية",
+  "cat": "رياضة",
+  "cand": null
+ },
+ {
+  "name": "البحرين الرياضية ١",
+  "cat": "رياضة",
+  "cand": null
+ },
+ {
+  "name": "البحرين الرياضية ٢",
+  "cat": "رياضة",
+  "cand": null
+ },
+ {
+  "name": "روتانا سينما",
+  "cat": "روتانا",
+  "cand": {
+   "id": "UCrfGOrWQUqLM3_McAb2suHA",
+   "title": "روتانا سينما",
+   "verified": false
+  }
+ },
+ {
+  "name": "نجوم FM",
+  "cat": "منوعات",
+  "cand": {
+   "id": "UCVOVT3O2H7isu4w3eBG36Cg",
+   "title": "نجوم FM",
+   "verified": false
+  }
+ },
+ {
+  "name": "٩٠٩٠",
+  "cat": "منوعات",
+  "cand": {
+   "id": "UCTDp9GVaKSiZH-EzlVbUKyg",
+   "title": "٩٠٩٠ .",
+   "verified": false
+  }
+ },
+ {
+  "name": "أغاني أغاني",
+  "cat": "منوعات",
+  "cand": {
+   "id": "UCO27Ld8Tgg643_VQELWGLTQ",
+   "title": "أغاني أغانى",
+   "verified": false
+  }
+ },
+ {
+  "name": "AL24 أخبار",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "العربية English",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "العربية برامج",
+  "cat": "وثائقية",
+  "cand": {
+   "id": "UCqDqw-w6CWcCsDurb-yOCGA",
+   "title": "العربية برامج",
+   "verified": false
+  }
+ },
+ {
+  "name": "العربي ٢",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "العراقية الإخبارية",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCSVIxqucMLbgADHb7TxRU2Q",
+   "title": "العراقية الاخبارية",
+   "verified": false
+  }
+ },
+ {
+  "name": "العراقية الرياضية",
+  "cat": "رياضة",
+  "cand": {
+   "id": "UCb7qe6SLeab0C8gGhP5So2g",
+   "title": "العراقية الرياضية",
+   "verified": false
+  }
+ },
+ {
+  "name": "الجزيرة مباشر ٢٤",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "الميادين",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "النجاح الإخبارية",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "القرآن الكريم السعودية",
+  "cat": "دينية",
+  "cand": {
+   "id": "UCGBI7_9qQnsJNPnuv5Ws8cg",
+   "title": "القران الكريم السعودية",
+   "verified": false
+  }
+ },
+ {
+  "name": "السنة النبوية السعودية",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "التغيير",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "اليوم",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "الشرق راديو",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "البحرين قرآن",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "CTV القبطية",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "دبنقا",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "إليسا",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCr66yzh6R2_pEiRI8Rx-dVg",
+   "title": "اليسا",
+   "verified": false
+  }
+ },
+ {
+  "name": "إذاعة القرآن الكريم",
+  "cat": "دينية",
+  "cand": {
+   "id": "UCrZNAOv_KBLfb-3TFgxIZqg",
+   "title": "إذاعة القرآن الكريم",
+   "verified": false
+  }
+ },
+ {
+  "name": "هدى",
+  "cat": "دينية",
+  "cand": {
+   "id": "UCDAJqyCkaSovi3DeRZ-5veg",
+   "title": "هدى",
+   "verified": false
+  }
+ },
+ {
+  "name": "آي نيوز",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "اقرأ",
+  "cat": "دينية",
+  "cand": {
+   "id": "UCEVNz4yKqOK5a6JD1f1kv0g",
+   "title": "اقرأ",
+   "verified": false
+  }
+ },
+ {
+  "name": "اقرأ قرآن",
+  "cat": "دينية",
+  "cand": {
+   "id": "UCRgJAUmgfnY-RoUTu_KnFCg",
+   "title": "اقرأ قرآن ",
+   "verified": false
+  }
+ },
+ {
+  "name": "إذاعة جدة",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "الكويت ٢",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "الكويت القرين",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "الكويت إثراء",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "الكويت أخبار",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "مكة",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "ميدي ١",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "عمان مباشر",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "بانوراما FM",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "PMC",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "قطر قرآن",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "الصحراء ٢٤",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "إذاعة الشارقة قرآن",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "الشارقة",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "سكاي نيوز عمودي",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "سوريا",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "فلسطيني",
+  "cat": "منوعات",
+  "cand": {
+   "id": "UCHaCflRWUvF2DVmdLQNWc9g",
+   "title": "فلسطيني ",
+   "verified": false
+  }
+ },
+ {
+  "name": "موزاييك FM",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "TRT World",
+  "cat": "عالمية",
+  "cand": {
+   "id": "UC7fWeaHhqgM4Ry-RMpM2YYw",
+   "title": "TRT World",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sky News",
+  "cat": "عالمية",
+  "cand": {
+   "id": "UCoMdktPbSTixAyNGwb-UYkQ",
+   "title": "Sky News",
+   "verified": false
+  }
+ },
+ {
+  "name": "Euronews",
+  "cat": "عالمية",
+  "cand": {
+   "id": "UCSrZ3UV4jOidv8ppoVuvW9Q",
+   "title": "euronews",
+   "verified": false
+  }
+ },
+ {
+  "name": "CGTN",
+  "cat": "عالمية",
+  "cand": {
+   "id": "UCgrNz-aDmcr2uuto8_DL2jg",
+   "title": "CGTN",
+   "verified": false
+  }
+ },
+ {
+  "name": "RT عربي",
+  "cat": "عالمية",
+  "cand": {
+   "id": "UC7BtM88R3sdt1SBeAUf-OOg",
+   "title": "RT عربي",
+   "verified": false
+  }
+ },
+ {
+  "name": "روتانا موسيقى",
+  "cat": "روتانا",
+  "cand": {
+   "id": "UCSipFB9av3pFOH6DzDGwgaw",
+   "title": "روتانا موسيقى",
+   "verified": false
+  }
+ },
+ {
+  "name": "القاهرة والناس",
+  "cat": "مصرية بث رسمي",
+  "cand": {
+   "id": "UCzWdc0aUo0IDk5ysLrt04hw",
+   "title": "القاهرة والناس",
+   "verified": false
+  }
+ },
+ {
+  "name": "القاهرة والناس ٢",
+  "cat": "مصرية",
+  "cand": null
+ },
+ {
+  "name": "ماسبيرو زمان",
+  "cat": "مصرية",
+  "cand": {
+   "id": "UColf1L4k9OVGwzuwNkzEOLg",
+   "title": "ماسبيرو زمان",
+   "verified": false
+  }
+ },
+ {
+  "name": "روتانا كلاسيك",
+  "cat": "روتانا",
+  "cand": {
+   "id": "UCrX3viYvwarQRxnjVFk7Idw",
+   "title": "روتانا كلاسيك ",
+   "verified": false
+  }
+ },
+ {
+  "name": "روتانا كليب",
+  "cat": "روتانا",
+  "cand": {
+   "id": "UCu_1c3fWfXPt_5bLDJ37vaQ",
+   "title": "روتــــــــانـــــــــــا كليب",
+   "verified": false
+  }
+ },
+ {
+  "name": "MBC مصر",
+  "cat": "MBC",
+  "cand": {
+   "id": "UCnFKsbAof9fRv614I4wJX_w",
+   "title": "MBC مصر",
+   "verified": false
+  }
+ },
+ {
+  "name": "MBC FM",
+  "cat": "MBC",
+  "cand": {
+   "id": "UCr78SHUg_xE5G1giBC7Q52w",
+   "title": "MBC FM",
+   "verified": false
+  }
+ },
+ {
+  "name": "الغد",
+  "cat": "مصرية",
+  "cand": null
+ },
+ {
+  "name": "وطن",
+  "cat": "مصرية",
+  "cand": {
+   "id": "UCtwdZ_SeAaPmz1H4OF2yAgA",
+   "title": "وطن",
+   "verified": false
+  }
+ },
+ {
+  "name": "الحياة",
+  "cat": "مصرية",
+  "cand": null
+ },
+ {
+  "name": "السعودية",
+  "cat": "سعودية",
+  "cand": null
+ },
+ {
+  "name": "الإخبارية",
+  "cat": "سعودية",
+  "cand": null
+ },
+ {
+  "name": "الكويت ١",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "الكويت العربية",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "قطر ١",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "قطر ٢",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "الشارقة ٢",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "عجمان",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "الوسطى",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "NTV الإمارات",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "البحرين",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "البحرين الدولية",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "عمان",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "عمان الثقافية",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "الريان",
+  "cat": "خليجية",
+  "cand": {
+   "id": "UClQA222toJaunbT1gCPi14Q",
+   "title": "الريان ",
+   "verified": false
+  }
+ },
+ {
+  "name": "الأردن",
+  "cat": "خليجية",
+  "cand": null
+ },
+ {
+  "name": "الأردن دراما",
+  "cat": "دراما",
+  "cand": null
+ },
+ {
+  "name": "الأردن كوميدي",
+  "cat": "دراما",
+  "cand": null
+ },
+ {
+  "name": "الأردن أغاني",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "MTV لبنان",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "LBC",
+  "cat": "منوعات",
+  "cand": {
+   "id": "UCb1Ti1WKPauPpXkYKVHNpsw",
+   "title": "LBC",
+   "verified": false
+  }
+ },
+ {
+  "name": "الجديد",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "فيوتشر",
+  "cat": "منوعات",
+  "cand": {
+   "id": "UCwpbkiGsM8fUCZqRJsIDecg",
+   "title": "فيوتشر",
+   "verified": false
+  }
+ },
+ {
+  "name": "لانا",
+  "cat": "منوعات",
+  "cand": {
+   "id": "UCH0YsAT-TAfbhpuE6RnNG8w",
+   "title": "لانا ",
+   "verified": false
+  }
+ },
+ {
+  "name": "اقرأ أفريقيا وأوروبا",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "الايمان",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "نورسات",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "نور الشرق",
+  "cat": "دينية",
+  "cand": {
+   "id": "UC9faCuXETAh7rYWSggS3SKQ",
+   "title": "نور الشرق",
+   "verified": false
+  }
+ },
+ {
+  "name": "Peace TV English",
+  "cat": "دينية",
+  "cand": {
+   "id": "UCTzmbtcSKJu6h57ylVAp_ZA",
+   "title": "Peace TV English",
+   "verified": false
+  }
+ },
+ {
+  "name": "نور",
+  "cat": "دينية",
+  "cand": null
+ },
+ {
+  "name": "الجزيرة الإنجليزية",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "الجزيرة مباشر ٢",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "CNBC عربية",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "كيو بي سي",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "كردستان ٢٤",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "روداو",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "السودان",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "سوريا TV",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UC-3MPBZ5PDdbhOV_HcBAS3Q",
+   "title": "سوريا TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "الثانية السورية",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "الشرق ديسكفري",
+  "cat": "وثائقية",
+  "cand": null
+ },
+ {
+  "name": "أفارين",
+  "cat": "أطفال",
+  "cand": null
+ },
+ {
+  "name": "PMC رويال",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "3.16",
+  "cat": "منوعات",
+  "cand": null
+ },
+ {
+  "name": "المحور",
+  "cat": "مصرية بث رسمي",
+  "cand": {
+   "id": "UCkMCOMEML786Rzfwgz6xhGg",
+   "title": "المحور",
+   "verified": false
+  }
+ },
+ {
+  "name": "ماسبيرو دراما",
+  "cat": "مصرية بث رسمي",
+  "cand": {
+   "id": "UCrIy5XTmRPwZPOlilXDWacA",
+   "title": "ماسبيرو دراما",
+   "verified": false
+  }
+ },
+ {
+  "name": "إكسترا نيوز",
+  "cat": "مصرية بث رسمي",
+  "cand": {
+   "id": "UC6dYjXwY8h3WL42EiOq_Nrg",
+   "title": "إكسترا نيوز",
+   "verified": false
+  }
+ },
+ {
+  "name": "دجلة",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCQyRR2aoAkFA8NYPSlRUOew",
+   "title": "دجلة",
+   "verified": false
+  }
+ },
+ {
+  "name": "Alabbassia TV",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Al Manar",
+  "cat": "لبنانية",
+  "cand": {
+   "id": "UCZAgS5S1FEoJKrByteVqMtg",
+   "title": "al manar",
+   "verified": false
+  }
+ },
+ {
+  "name": "صوت لبنان",
+  "cat": "لبنانية",
+  "cand": {
+   "id": "UC4bHUAJh-WVakhOd5YdrYKA",
+   "title": "صوت لبنان",
+   "verified": false
+  }
+ },
+ {
+  "name": "Noursat English",
+  "cat": "لبنانية",
+  "cand": null
+ },
+ {
+  "name": "Nour Al Koddas",
+  "cat": "لبنانية",
+  "cand": null
+ },
+ {
+  "name": "تلفزيون قطر",
+  "cat": "قطرية",
+  "cand": {
+   "id": "UCjCPJeadP2nOu4hxnvF4Gdg",
+   "title": "تلفزيون قطر",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة قطر 2",
+  "cat": "قطرية",
+  "cand": null
+ },
+ {
+  "name": "Al Rayyan Old TV",
+  "cat": "قطرية",
+  "cand": null
+ },
+ {
+  "name": "الجزيرة 2",
+  "cat": "قطرية",
+  "cand": {
+   "id": "UC5lnLMDduMo4hUKJUZPkH-g",
+   "title": "الجزيرة 2",
+   "verified": false
+  }
+ },
+ {
+  "name": "Al Jazeera العربية",
+  "cat": "عالمية",
+  "cand": null
+ },
+ {
+  "name": "Al Hadath العربية",
+  "cat": "عالمية",
+  "cand": null
+ },
+ {
+  "name": "DW العربية",
+  "cat": "عالمية",
+  "cand": null
+ },
+ {
+  "name": "Sky News العربية",
+  "cat": "عالمية",
+  "cand": null
+ },
+ {
+  "name": "Action Hollywood Movies",
+  "cat": "عالمية",
+  "cand": {
+   "id": "UCp9GRzfDDvyk7UvWBmKydvw",
+   "title": "Action Hollywood Movies",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rai 1",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC_0bUO4ZM82kOn5VHQwEWTQ",
+   "title": "RAI 1",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rai 2",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rai 3",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCxKX4gd1ZfFdFo-u5aj9RlQ",
+   "title": "rai :3",
+   "verified": false
+  }
+ },
+ {
+  "name": "La7",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCxrPzaf2B_l6NvnmIRp5EKg",
+   "title": "La7",
+   "verified": false
+  }
+ },
+ {
+  "name": "Nove",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCUbQUzFjyDtRw-311tyvyzw",
+   "title": "NOVE",
+   "verified": false
+  }
+ },
+ {
+  "name": "TV 2000",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC_Z-_14yKZXx8xwuicKHfRg",
+   "title": "TV 2000",
+   "verified": false
+  }
+ },
+ {
+  "name": "Real Time",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "QVC",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCW4gXUEypFeI3xgoQ27LFBA",
+   "title": "QVC",
+   "verified": false
+  }
+ },
+ {
+  "name": "Food Network",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC8Y-jrV8oR3s2Ix4viDkZtA",
+   "title": "Food Network",
+   "verified": false
+  }
+ },
+ {
+  "name": "RTL 102.5",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCdRQAy9c5cJ4oQG_US3qq-g",
+   "title": "RTL 102.5",
+   "verified": false
+  }
+ },
+ {
+  "name": "Discovery Channel",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCcP6Vtkc2DtQ0IV9r_x6pCQ",
+   "title": "Discovery Channel",
+   "verified": false
+  }
+ },
+ {
+  "name": "Giallo",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCVS6eLTjRnJITtNNlo5HkIg",
+   "title": "Giallo",
+   "verified": false
+  }
+ },
+ {
+  "name": "Super!",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCNvVDGaj-_KVMLKXK2u2fjw",
+   "title": "Super",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rai News 24",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCO20xiC9CT89st5nNUKWI_A",
+   "title": "Rai news 24",
+   "verified": false
+  }
+ },
+ {
+  "name": "TGCOM 24",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCKJYcLBCGjxvm5Ncw45Laqw",
+   "title": "TGCOM 24",
+   "verified": false
+  }
+ },
+ {
+  "name": "DMAX",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCePQWJZegisuUJDY3Uz5Iag",
+   "title": "DMax",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rai Storia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCXGuIugXriSXZwm-mjAvFLQ",
+   "title": "Rai Storia",
+   "verified": false
+  }
+ },
+ {
+  "name": "HGTV – Home & Garden Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rai Scuola",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Turbo",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCus8EVJ7Oc9zINhs-fg8l1Q",
+   "title": "Turbo",
+   "verified": false
+  }
+ },
+ {
+  "name": "Travel TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC9EV6BuDQ5Hu3XYgasP5kRA",
+   "title": "Travel TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Radio 105 TV Ⓖ",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "R101 TV Ⓖ",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Deejay TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RadioItaliaTV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio KISS KISS TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RTL 102.5 Traffic",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "MAN-GA",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio24-IlSole24OreTV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "BeJoy.Kids",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCPWrFYKeAOXvi3BXer6mgNg",
+   "title": "Bejoy kids ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Gambero Rosso",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCplt2D0B6Yt2exBADRKEKoQ",
+   "title": "Gambero Rosso",
+   "verified": false
+  }
+ },
+ {
+  "name": "RadioFreccia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCrbFT-rN68hREfsbuJsJmag",
+   "title": "RadioFreccia",
+   "verified": false
+  }
+ },
+ {
+  "name": "RDS Social TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio ZETA",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC0mwtEXzsduT3a9R_Ajyrfg",
+   "title": "Radio Zeta",
+   "verified": false
+  }
+ },
+ {
+  "name": "Mediaset Italia - America",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Mediaset Italia - Australia e Asia",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Mediaset Italia - Europa e Africa",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rai Italia Asia e Australia",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rai Italia Europa e Africa",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rai Italia Nord America",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rai Italia Sud America",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rai World Premium",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Montecarlo TV Ⓖ",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Virgin Radio TV Ⓖ",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Senato TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Camera dei Deputati Ⓢ",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "UniNettuno University TV Ⓖ",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "111 Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCcnOiE483Uo4MzT9J1O6ZqA",
+   "title": "111 Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "12 Tv Parma",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "4 You Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC5Ux8AdsNWUoJKc82SDdkmg",
+   "title": "4 You TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Alpauno",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Alto Adige Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCohfIDMYXw9Sw4DbQ3fYQ_Q",
+   "title": "Alto Adige TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "AM Terni Television",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCZ--K_Z6bZajgNAMywwMMQA",
+   "title": "AM Terni Television",
+   "verified": false
+  }
+ },
+ {
+  "name": "Antenna 2 Bergamo",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Antenna Sicilia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCwd9dNx5jPumESUYKgW6tkg",
+   "title": "Antenna Sicilia",
+   "verified": false
+  }
+ },
+ {
+  "name": "Antenna Sud",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCz_v0T4sQtnzPzen_NYTulA",
+   "title": "Antenna Sud",
+   "verified": false
+  }
+ },
+ {
+  "name": "Antenna Sud Extra",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Aristanis SuperTv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Arte Network Orler",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Aurora Arte",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCsjfrNJ5eUWLEXsff1crcVg",
+   "title": "Aurora Arte",
+   "verified": false
+  }
+ },
+ {
+  "name": "Azzurra Tv Vco",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Bella e Monella TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Bergamo Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "BOM Channel",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Cafe Tv 24",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Calabria tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCNFWDio5u5Cbqgh3LZfaoNg",
+   "title": "Calabria Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Canale 10",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Canale 2",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Canale 21",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCSNMhf73dL4Dtzk2eCFBjVw",
+   "title": "Canale 21",
+   "verified": false
+  }
+ },
+ {
+  "name": "Canale 21 Extra",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Canale 8 Campania",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Casa Sanremo Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Cittaceleste Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Company Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCEJcn7sUVbsMqLkRAIwRVgw",
+   "title": "Company TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Cusano Italia Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Deluxe 139",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Di.Tv 80",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "E'live Brescia Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Easy Tv Canale 190",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Enjoy Television",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC55ElwaRpXU0DNFAQgNKPdw",
+   "title": "Enjoy Television",
+   "verified": false
+  }
+ },
+ {
+  "name": "Entella Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCk7a_ThP2izq_awxkFHuPJQ",
+   "title": "Entella TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Esperia Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCacjWTOtUpjKD9GteBzLFvQ",
+   "title": "ESPERIA TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Etna Espresso Channel",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Euro Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCiUtqdy74TvsWvx7llKIHrA",
+   "title": "Euro TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Extra Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCG_15BGn70uq9rpveZkO0WQ",
+   "title": "Extra TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Fano Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCeGgGNTbp0bGoLB2fIFrD7w",
+   "title": "fano tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Fascino Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "GRP Televisione",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Giornale Radio Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Globo Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCWA8FIEa7AoGquyYsijw5sg",
+   "title": "Globo TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Globus Television",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Icaro Tv Rimini",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Italia 2 Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Iunior Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "La Tenda Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC1kw2numzfm148tNLLTgYhg",
+   "title": "La Tenda Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "La tr3 Marsala",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "LaC News 24",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCDod7dMYmomMiaT4zcEzF_Q",
+   "title": "LaC news 24",
+   "verified": false
+  }
+ },
+ {
+  "name": "LaC Tv Calabria",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Lab Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCk7hGtkziQvqyKdyhuhFMsw",
+   "title": "LAB TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Lazio Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC0tv6No6xUrSfmsSlJbWQaQ",
+   "title": "Lazio TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Lira Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCxBz6SH_5eA-t0L_vLjzY5w",
+   "title": "Lira Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Lombardia Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Made in BO",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCWDV_bdf8QOz4y_Tip8IIlg",
+   "title": "MADE in BO",
+   "verified": false
+  }
+ },
+ {
+  "name": "Maria Vision",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Medjugorje Italia Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCXwbo8fksWFdynrPBo821wg",
+   "title": "MEDJUGORJE ITALIA TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Minformo Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Motori Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "NTI Canale 271",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Nuova Tv 1",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Onda Novara Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Onda Tv Sicilia",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Orler Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCeQRMicFMGAhXsKfBgcZRSw",
+   "title": "orler tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Padre Pio Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC6tZWEYfNqoF8XjF7xA-DHg",
+   "title": "Padre Pio TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Parole di Vita",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCkyvDVazBdlGyoW9DHKq4yQ",
+   "title": "Parole di Vita",
+   "verified": false
+  }
+ },
+ {
+  "name": "Partenope Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC1WO_0siHUqBdug_4jigm7w",
+   "title": "PARTENOPE TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Peer Tv Alto Adige",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Peer TV Südtirol",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Prima Tv Napoli",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCbYHHkXBS2gOacqhZLGvAmA",
+   "title": "Prima TV Napoli",
+   "verified": false
+  }
+ },
+ {
+  "name": "Prima Tv Sicilia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC13hQcLTNhwptZpipQv9VfQ",
+   "title": "Prima Tv Sicilia",
+   "verified": false
+  }
+ },
+ {
+  "name": "PrimaFREE",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Primocanale",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCzioR9NZFjSWfM7bGDjG17A",
+   "title": "Primocanale",
+   "verified": false
+  }
+ },
+ {
+  "name": "Radio 3M InBlu",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio 51 Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Arancia TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Birikina Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Bruno Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Delta 1 TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Digiesse TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Ibiza",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCVbbclmj0Bb7GveK8ShychQ",
+   "title": "Radio Ibiza",
+   "verified": false
+  }
+ },
+ {
+  "name": "Radio Immagine Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Juke Box TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Kiss Kiss Italia TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Kiss Kiss Napoli TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Libertà",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCRx41CWBESwe4t3TePe2KsQ",
+   "title": "Radio Libertà",
+   "verified": false
+  }
+ },
+ {
+  "name": "Radio m2o Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Monte Kronio Tv (R.M.K.)",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Norba Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCRcNn9QEHWbmSh823T5zRLw",
+   "title": "Radio Norba TV ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Radio Number One TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Padova TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Piter Pan Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Punto Zero TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Radio Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCZQIPu6LfVfzEnJqDHpWamg",
+   "title": "Radio Radio TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Radio Radiosa Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Ritmo 80 TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Studio TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCp6CEjjxTH6k2gqZNmWTelw",
+   "title": "Radio Studio tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Radio Taormina TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Televisione Sarda",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Tivù Azzurra",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Ran Friul",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Reggio Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rete 55",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC36PbM4OPfroLpJsVBa0GTw",
+   "title": "Rete 55",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rete 7 Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rete 8 Vga",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rete 8 Sport",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rete Biella Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rete Mia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCWT91HFgTkpLJvf-n7C7IuQ",
+   "title": "Rete Mia",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rete Oro Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rete Sole",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rete Tv Italia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCGlnOhd4umvgQ9Qjz-OlF0Q",
+   "title": "RETE TV ITALIA",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rossini Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCevSlAuBsyc4KpauhvBKK2w",
+   "title": "Rossini TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "RTC Quarta Rete",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCcyzetpwnpb6QlifY8pBGnw",
+   "title": "RTC Quarta Rete",
+   "verified": false
+  }
+ },
+ {
+  "name": "RTC Telecalabria",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RTL 102.5 + Plus",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RTM Manduria",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCMKZ7KOpKvsgjlO1EZhUPKQ",
+   "title": "RTM Manduria",
+   "verified": false
+  }
+ },
+ {
+  "name": "RTN Napoli",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rtp Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC3q7MrUI879BxAflWgU4kZw",
+   "title": "RTP Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rttr",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCYKb3siBFr0bkwXGRhPalgA",
+   "title": "RTTR",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rtv 38 Toscana",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Set Tv Cilento",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Sienatv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Sophia Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC_2R__NtLUxBTOiHqTbw37A",
+   "title": "Sophia TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Stiletv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC4AfJHkkD_X2VD9GdnLp5Ng",
+   "title": "StileTV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Studio 100",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCHGtQm3ygBLNxPDYRg_sBTQ",
+   "title": "Studio 100",
+   "verified": false
+  }
+ },
+ {
+  "name": "Super J Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC9b579InkSoy9mkSl31Bhwg",
+   "title": "Super j TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Super Six",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCf_RPVuBwk5ujrS8nk5hpJw",
+   "title": "Super Six",
+   "verified": false
+  }
+ },
+ {
+  "name": "TRC Santeramo",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TRG Media",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCRUFpmPPsqAhIZQAYrI9jOA",
+   "title": "TRG Media",
+   "verified": false
+  }
+ },
+ {
+  "name": "TRL Tele Radio Leo",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TRSP Tele Radio San Pietro",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TSD Tv Arezzo(Tele San Domenico)",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TSN Tele Sondrio News",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TVL (TV Libera Pistoia)",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tcf Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC_Sm93-q3h_IOp5y6jtUJwA",
+   "title": "TCF TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Acras",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Bari",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCCuduwdtQ8kysGN6ENdfdvw",
+   "title": "Tele Bari",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Belluno",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Boario",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Bruzzano",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC_rZRMfWTyUansp03pJ0EDQ",
+   "title": "tele bruzzano",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Club Italia",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Telecolor",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCM0hgyI3djZu8O92RUivdOw",
+   "title": "telecolor",
+   "verified": false
+  }
+ },
+ {
+  "name": "Telecolor Sicilia",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Telecolore Salerno",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCaRQCR9oPY5donVCJeVU8Kg",
+   "title": "Telecolore Salerno",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Cupole",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Foggia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCMZNBKGg2wjp7eLE10QZj9Q",
+   "title": "Tele Foggia",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Friuli",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Gela",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCfJxqsX4mk1KfRulZaI20Cg",
+   "title": "Tele Gela",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Golfo RTG",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Ischia",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Laser",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCoXPSBg3YbUGeadhpD34FDA",
+   "title": "tele laser",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Liguria Sud",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCy1Oc2wh-7qicyiM2f5DcKQ",
+   "title": "Tele Liguria Sud",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Mantova",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Mia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCf-LCCBivvcKiVHoN4rC3QQ",
+   "title": "Tele Mia",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Mia Extra",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Mistretta",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Nord Genova",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TG Norba 24",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TGS Telegiornale di Sicilia",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Telenorba",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCzEyjgDhIBKAB-NeMPYd1IQ",
+   "title": "Telenorba",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele One",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCtuZfjnQrjSJC30VWvzPrEA",
+   "title": "TELE ONE",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tele Pace Trento",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Piadena",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Radio Ercolano",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Radio Pace 1",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Radio Pace 2",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Radio Pace 3",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Radio Pace 4",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Ritmo",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele Tricolore",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tele8 Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Telecity Lombardia",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Telecity Piemonte",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Telecity Valle D'Aosta",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TeleMajg",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCCArzej3nMvM67v0YjcBlpQ",
+   "title": "TeleMajg",
+   "verified": false
+  }
+ },
+ {
+  "name": "Telerama",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCb9EmqspwO4fHZHvJdM38HA",
+   "title": "Telerama",
+   "verified": false
+  }
+ },
+ {
+  "name": "Teleromagna",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCSSWRmj_PC8sUtO5oQk6nvQ",
+   "title": "Teleromagna",
+   "verified": false
+  }
+ },
+ {
+  "name": "Teleromagna 24",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TeleRomaDue",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Teleuniverso",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCqKxlazMPRAnU9TA1a1nIQg",
+   "title": "teleuniverso",
+   "verified": false
+  }
+ },
+ {
+  "name": "TLT Molise",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tv Luna Napoli",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCxxhwyCWRSWIbDsBwyNdb-g",
+   "title": "TV LUNA NAPOLI",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tv Prato",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCqTe0ZymoNisHEFRyNerf_Q",
+   "title": "TV PRATO",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tv Qui Modena",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Tv Yes",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCRhlMS8Cdai03MenX5cPGkw",
+   "title": "Tv Yes",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tvrs Tv",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Umbria Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCFx23eqKOLh3k59w0lLU_zA",
+   "title": "Umbria TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Uno4 Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCXpIgM-HnDoUqTltMAkIKRg",
+   "title": "Uno4 TV ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Vera Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCwpYZnxs90zvcPsFogdtptQ",
+   "title": "Vera TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Video Calabria",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCnd1lMHdLXKehE8uXA221KQ",
+   "title": "Video Calabria",
+   "verified": false
+  }
+ },
+ {
+  "name": "Video Mediterraneo",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC1wQvuwNq9mbXOPNeI1hVCg",
+   "title": "Video Mediterraneo",
+   "verified": false
+  }
+ },
+ {
+  "name": "Video Regione Sicilia",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Videonovara",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Videotelecarnia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCEsqydQI9KXtyhbxuOWapKw",
+   "title": "videotelecarnia",
+   "verified": false
+  }
+ },
+ {
+  "name": "WLTV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCjqkqjxiwjxddaZovWcKPCA",
+   "title": "WLTV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Handicap TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCa1pxLbs5ioN7kqAhjoTyjg",
+   "title": "Handicap Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Air Connect TV",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "TRT Haber",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCBgTP2LOFVPmq15W-RH-WXA",
+   "title": "TRT Haber",
+   "verified": false
+  }
+ },
+ {
+  "name": "TRT Çocuk",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCrFf5dtMe6M1XJHqbKJ4X6Q",
+   "title": "TRT Çocuk",
+   "verified": false
+  }
+ },
+ {
+  "name": "TRT Müzik",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCA9hDdBlGptiL0eUftorgHg",
+   "title": "TRT Müzik",
+   "verified": false
+  }
+ },
+ {
+  "name": "TRT Avaz",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCib1E6oJRLd2pXkxqzxyg7A",
+   "title": "TRT Avaz",
+   "verified": false
+  }
+ },
+ {
+  "name": "TRT Kurdî",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "TRT Arabi",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "TRT Türk",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCLsoxdkbC8SS2BiVF23HB7w",
+   "title": "TRT Türk",
+   "verified": false
+  }
+ },
+ {
+  "name": "TRT EBA Ortaokul",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "DW",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "NBC News NOW",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "Reuters",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UChqUTb7kYRX8-EiaN3XFrSQ",
+   "title": "Reuters",
+   "verified": false
+  }
+ },
+ {
+  "name": "CBS News",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UC8p1vwvWtl6T73JiExfWs1g",
+   "title": "CBS News",
+   "verified": false
+  }
+ },
+ {
+  "name": "India Today",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCYPvAwZP8pZhSMW8qs7cVCw",
+   "title": "India Today",
+   "verified": false
+  }
+ },
+ {
+  "name": "Scripps News",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCTln5ss6h6L_xNfMeujfPbg",
+   "title": "Scripps News",
+   "verified": false
+  }
+ },
+ {
+  "name": "USA Today",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCP6HGa63sBC7-KHtkme-p-g",
+   "title": "USA TODAY",
+   "verified": false
+  }
+ },
+ {
+  "name": "Global News",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UChLtXXpo4Ge1ReTEboVvTDg",
+   "title": "Global News",
+   "verified": false
+  }
+ },
+ {
+  "name": "Russia Today Ⓖ",
+  "cat": "أخبار",
+  "cand": null
+ },
+ {
+  "name": "TalkTV",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCm0yTweyAa0PwEIp0l3N_gA",
+   "title": "TalkTV",
+   "verified": false
+  }
+ },
+ {
+  "name": "SABC News",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UC8yH-uI81UUtEMDsowQyx1g",
+   "title": "SABC News",
+   "verified": false
+  }
+ },
+ {
+  "name": "Cheddar News",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCWEmZpYqSQmVd1Ij2qlfY-w",
+   "title": "Cheddar News",
+   "verified": false
+  }
+ },
+ {
+  "name": "Yahoo! Finance",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCEAZeUIeJs0IjQiqTCdVSIg",
+   "title": "Yahoo Finance",
+   "verified": false
+  }
+ },
+ {
+  "name": "Moconomy",
+  "cat": "أخبار",
+  "cand": {
+   "id": "UCoOHTipX1_cNiC9seIPfUXA",
+   "title": "Moconomy",
+   "verified": false
+  }
+ },
+ {
+  "name": "AccuWeather NOW",
+  "cat": "عالمية",
+  "cand": null
+ },
+ {
+  "name": "Fox Weather",
+  "cat": "عالمية",
+  "cand": {
+   "id": "UC1FbPiXx59_ltnFVx7IxWow",
+   "title": "FOX Weather",
+   "verified": false
+  }
+ },
+ {
+  "name": "RT Documentary English Ⓖ",
+  "cat": "عالمية",
+  "cand": null
+ },
+ {
+  "name": "Peer TV South Tyrol",
+  "cat": "عالمية",
+  "cand": null
+ },
+ {
+  "name": "2M Monde",
+  "cat": "مغربية",
+  "cand": {
+   "id": "UC4CKykQ3A7GF3l7alslR0uA",
+   "title": "2M MONDE",
+   "verified": false
+  }
+ },
+ {
+  "name": "4Kurd",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCY-OBp6hr5ETpGzMv1eMK8A",
+   "title": "4KURD",
+   "verified": false
+  }
+ },
+ {
+  "name": "4 Music",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC_2KhEBF7smybZt9QG-bYIg",
+   "title": "4 Music",
+   "verified": false
+  }
+ },
+ {
+  "name": "۴یو تی‌وی",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "6ter",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCaPGdww4ECHeWmBy1wW7p0A",
+   "title": "6ter",
+   "verified": false
+  }
+ },
+ {
+  "name": "7 Gold",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCfPeg4ChVPDaRfqNyBRCeJw",
+   "title": "7 Gold",
+   "verified": false
+  }
+ },
+ {
+  "name": "7 RadioVisione",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCf2lJwhnLwGIl9HVWydMMcQ",
+   "title": "7 Radiovisione",
+   "verified": false
+  }
+ },
+ {
+  "name": "24 TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCN7VYCsI4Lx1-J4_BtjoWUA",
+   "title": "24 TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "70-80 TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "A2i TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "A2TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCp-K8ki2rz3wuyr_m0pXzHg",
+   "title": "A2tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "AB1",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCRfb80dks15Cfx6HKaJfQPw",
+   "title": "AB1",
+   "verified": false
+  }
+ },
+ {
+  "name": "ABNsat",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "ACI Sport TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCZ7UpOvAa1FEkFpy_ShTGpg",
+   "title": "ACI Sport TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Action",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC3A4L_T5M_LL5Oqs84f7iwg",
+   "title": "Action",
+   "verified": false
+  }
+ },
+ {
+  "name": "ADN TV+",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Africa 24",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCmEcEP_oCZJ6Mr1uxhUFyRg",
+   "title": "Africa 24",
+   "verified": false
+  }
+ },
+ {
+  "name": "Africa 24 English",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Africa 24 Sport",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Africanews English",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Africanews French",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Agro TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCuOHzqOC54YR_Db4G5p1hXA",
+   "title": "Agro TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "A Haber",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCKQhfw-lzz0uKnE1fY1PsAA",
+   "title": "A Haber",
+   "verified": false
+  }
+ },
+ {
+  "name": "Aksu TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCcDfjR-MdfVEJRR7qyZDgaA",
+   "title": "Aksu TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Al Alam Al Yawm",
+  "cat": "سعودية",
+  "cand": null
+ },
+ {
+  "name": "العربية أسواق",
+  "cat": "إماراتية",
+  "cand": {
+   "id": "UCmJiUAeoDCsPp1WGX1nLgRA",
+   "title": "الـعربية أسـواق",
+   "verified": false
+  }
+ },
+ {
+  "name": "العربي 2",
+  "cat": "قطرية",
+  "cand": {
+   "id": "UCuCtlmcyOPNqdBf_FfrS7kg",
+   "title": "العربي 2",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة الاولى العراقية",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "قناة الغدير الفضائية",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UC9PnSejQdI1rf5tYzVGMqeQ",
+   "title": "قناة الغديـــــر الفضائية",
+   "verified": false
+  }
+ },
+ {
+  "name": "نقاش المستخدم",
+  "cat": "أردنية",
+  "cand": null
+ },
+ {
+  "name": "العراقيّة",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Al Iraqia Kurdish",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Al-Jawadain TV",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCQ4oNC4FFmXHjsHgcZ5hyPw",
+   "title": "Al Jawadain Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "الجزيرة‎",
+  "cat": "قطرية",
+  "cand": null
+ },
+ {
+  "name": "الجزيرة مباشر 24",
+  "cat": "قطرية",
+  "cand": null
+ },
+ {
+  "name": "الجزيرة مباشر التردد 2",
+  "cat": "قطرية",
+  "cand": null
+ },
+ {
+  "name": "خزامى راديو",
+  "cat": "سعودية",
+  "cand": null
+ },
+ {
+  "name": "المدينة",
+  "cat": "فلسطينية",
+  "cand": null
+ },
+ {
+  "name": "قناة المهرية الفضائية",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCuP3I0KTQqLR0z9GT6mls9w",
+   "title": "قناة المهرية الفضائية",
+   "verified": false
+  }
+ },
+ {
+  "name": "تلفزيون المسار",
+  "cat": "ليبية",
+  "cand": {
+   "id": "UCYUd-dJzFiS3-QR7VRphagQ",
+   "title": "تلفزيون المسار",
+   "verified": false
+  }
+ },
+ {
+  "name": "Alpe d'Huez TV",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Al Qamar TV",
+  "cat": "إماراتية",
+  "cand": {
+   "id": "UCXe1KUDtF0AhlUv_irbY7ow",
+   "title": "AL QAMAR TV ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Alquran",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "قناة الرشيد الفضائية",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCPZo-g-_c4gVCa4BiO7rxkQ",
+   "title": "قناة الرشيد الفضائية",
+   "verified": false
+  }
+ },
+ {
+  "name": "إذاعة الرياض",
+  "cat": "سعودية",
+  "cand": {
+   "id": "UC4cZvLXHMSDBxtgscvou5-w",
+   "title": "إذاعة الرياض",
+   "verified": false
+  }
+ },
+ {
+  "name": "الساحات",
+  "cat": "يمنية",
+  "cand": null
+ },
+ {
+  "name": "Al Shallal TV",
+  "cat": "إماراتية",
+  "cand": {
+   "id": "UCtq8hyw7SfuC5tajJ1iiRtw",
+   "title": "al shallal tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "الشرقية",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Al Sharqiya Min Kabla",
+  "cat": "إماراتية",
+  "cand": null
+ },
+ {
+  "name": "الشرقية للأخبار",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "تلفزيون عمّان",
+  "cat": "أردنية",
+  "cand": null
+ },
+ {
+  "name": "کەناڵی ئامۆژگاری",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Andorra TV",
+  "cat": "أوروبية",
+  "cand": null
+ },
+ {
+  "name": "Animaux",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "A Para",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCzrGg6iyRDuUSnO0cQ5oLcA",
+   "title": "A Para",
+   "verified": false
+  }
+ },
+ {
+  "name": "apart TV",
+  "cat": "أوروبية",
+  "cand": {
+   "id": "UCd7Mriv0MJHyt4rpsNU7MtA",
+   "title": "apart TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "arte",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCwI-JbGNsojunnHbFAc0M4Q",
+   "title": "ARTE",
+   "verified": false
+  }
+ },
+ {
+  "name": "A Spor",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCJElRTCNEmLemgirqvsW63Q",
+   "title": "A Spor",
+   "verified": false
+  }
+ },
+ {
+  "name": "AS TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCJ7JJ7_RXnLAJ4oxRKzaxHQ",
+   "title": "AS TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة أطفال ومواهب",
+  "cat": "سعودية",
+  "cand": null
+ },
+ {
+  "name": "ATV Alanya",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Automoto la chaine",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Avar TV",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCd6BFBcYOcW5r4oVpVBni3w",
+   "title": "AVAR TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "BeitolAbbas TV Channel",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Benguturk TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "BFM2",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "BFM Business",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCUsBMOIUl_ad6JUOC16DpmQ",
+   "title": "BFM Business",
+   "verified": false
+  }
+ },
+ {
+  "name": "BFM Lyon",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCdoZvj96JFBABnnsN2h1BDw",
+   "title": "BFM Lyon",
+   "verified": false
+  }
+ },
+ {
+  "name": "BFM TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCcONolMOYkJnxB4QiSowzeQ",
+   "title": "BFM TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Bi Kanal",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC87bkz4f6qcRmonU9fVEMCA",
+   "title": "Bi Kanal ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Bloomberg HT",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Boing",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC46cV6S9W33G4MpWsyHFAnQ",
+   "title": "Boing",
+   "verified": false
+  }
+ },
+ {
+  "name": "Brionnais TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCOHy3_IrbT-EDRh08bjEbVw",
+   "title": "Brionnais TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "BRTV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC16iRE_OPR7-u_yk5od2Aig",
+   "title": "BRTV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Caillou",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCZQJ1gnaNPgeGOb5R3GAasA",
+   "title": "CAILLOU",
+   "verified": false
+  }
+ },
+ {
+  "name": "Canale 5",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCm1K-kI9wyR6u-UR40MTzig",
+   "title": "CANALE 5",
+   "verified": false
+  }
+ },
+ {
+  "name": "Cannes Lerins TV",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Cartoonito",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCrFslqncMIdjD2WfB6pAcEg",
+   "title": "Cartoonito",
+   "verified": false
+  }
+ },
+ {
+  "name": "CG Entertainment",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCeWzte2dR3JMxhDgv-PWqTw",
+   "title": "CG Entertainment",
+   "verified": false
+  }
+ },
+ {
+  "name": "Ch4Teen Documentary",
+  "cat": "كويتية",
+  "cand": null
+ },
+ {
+  "name": "أول قناة فنية بالمغرب",
+  "cat": "مغربية",
+  "cand": null
+ },
+ {
+  "name": "Channel8",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Charity TV",
+  "cat": "لبنانية",
+  "cand": {
+   "id": "UC7-uRG0yX9NYVH55we_uy5A",
+   "title": "CHARITY TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Chasse & Peche",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Ciftci TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Cine 1",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCy3gL_l--kMCVlfj6_OY2EA",
+   "title": "Cine 1",
+   "verified": false
+  }
+ },
+ {
+  "name": "Cine Nanar",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Cine Western",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCFIoqOqavtEzcs_EbPi86PA",
+   "title": "cine western",
+   "verified": false
+  }
+ },
+ {
+  "name": "Class CNBC",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCPvJRT9l8tADdrGeQJfO06g",
+   "title": "Class CNBC",
+   "verified": false
+  }
+ },
+ {
+  "name": "Class TV Moda",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "CNBC-e",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCaO-M1dXacMwtyg0Pvovk4w",
+   "title": "CNBC-e",
+   "verified": false
+  }
+ },
+ {
+  "name": "Comedy Central",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCUsN5ZwHx2kILm84-jPDeXw",
+   "title": "Comedy Central",
+   "verified": false
+  }
+ },
+ {
+  "name": "Company TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCEJcn7sUVbsMqLkRAIwRVgw",
+   "title": "Company TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Crime District",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCWYEbfFukUH5zKhkhwedk1Q",
+   "title": "Crime District",
+   "verified": false
+  }
+ },
+ {
+  "name": "C Star",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC9wdnqZMTgDTkp91PwiAobA",
+   "title": "C STAR",
+   "verified": false
+  }
+ },
+ {
+  "name": "DBM TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC3GkYPET54tYuIvv9-Yy62g",
+   "title": "DBM Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Deniz Postasi TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC2zr5VwYCsS7X7fsO_SKQSA",
+   "title": "Deniz Postasi Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "DHA",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Diyanet TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UClkhOuzmu9R0gQOa7YiZxAg",
+   "title": "Diyanet TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Diyar TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCJHNKE2SDi1tjRYQ3KqwbNA",
+   "title": "Diyar tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Dost TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCXJgKsFHRJAqexdEQxW4NBQ",
+   "title": "Dost TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Dudelange TV",
+  "cat": "أوروبية",
+  "cand": null
+ },
+ {
+  "name": "Edessa TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCDPhyu94z_O1AMZZpV7I_Sg",
+   "title": "Edessa Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Ekoturk",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC0RSzZC8Rmu6tVsL93I8s9A",
+   "title": "ekoturk",
+   "verified": false
+  }
+ },
+ {
+  "name": "eldo.TV",
+  "cat": "أوروبية",
+  "cand": {
+   "id": "UCgtVSYB7EuKjPckT5EKa21g",
+   "title": "eldo.TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "الشرق",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "الوطنية 1",
+  "cat": "تونسية",
+  "cand": {
+   "id": "UClKxNIVbV4p19b428QRBqbg",
+   "title": "الوطنية 1",
+   "verified": false
+  }
+ },
+ {
+  "name": "الوطنية 2",
+  "cat": "تونسية",
+  "cand": {
+   "id": "UCZwRXhJB4e8pGNxQJU1B7_Q",
+   "title": "الوطنية\\\"2\\\"",
+   "verified": false
+  }
+ },
+ {
+  "name": "EmanTv",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCBNfRbMwsryBUW113WumNKQ",
+   "title": "EmanTV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Emotion L",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCvEuzSDWxSL8tNvnf5eo5TA",
+   "title": "Emotion l",
+   "verified": false
+  }
+ },
+ {
+  "name": "Entella TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCk7a_ThP2izq_awxkFHuPJQ",
+   "title": "Entella TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "ERTV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCrlyWolSLbmdjLOhC3I3wsA",
+   "title": "ERTV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Espansione TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCkIrfcrdlS7lwUcWClUbhow",
+   "title": "Espansione Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "ES TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCoE2SRA-Az-zzw8ErkuTi4Q",
+   "title": "ES TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "ETV Kayseri",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCr-5xqsTkH5OSVeTyo24iXw",
+   "title": "Etv Kayseri",
+   "verified": false
+  }
+ },
+ {
+  "name": "Euronews French",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Euronews Greek",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Euronews Hungarian",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Euronews Italian",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Euronews Russian",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Europe 1 TV",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Evandis Gospel TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCbH13kH6uCkaXff30diPU5A",
+   "title": "Evandis Gospel TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "FarmodaTV",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "FashionTV Paris L'Original",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Finans Turk TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Flash Haber TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "FM ITALIA",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Fortuna TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC-5DrwKfpbpxlw-ubt3X8Wg",
+   "title": "FORTUNA TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "France 2",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCeVNWDCgmvoYml5S7g-9fJg",
+   "title": "France 2",
+   "verified": false
+  }
+ },
+ {
+  "name": "France 3",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCDatGqR-38IBtMISeHmmotw",
+   "title": "France 3",
+   "verified": false
+  }
+ },
+ {
+  "name": "France 4",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCDHsmh81hEIn6PHdU3ZI1gQ",
+   "title": "France 4",
+   "verified": false
+  }
+ },
+ {
+  "name": "France 5",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "France 24",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCCCPCZNChQdGa9EkATeye4g",
+   "title": "FRANCE 24",
+   "verified": false
+  }
+ },
+ {
+  "name": "Franceinfo",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCO6K_kkdP-lnSCiO3tPx7WA",
+   "title": "franceinfo",
+   "verified": false
+  }
+ },
+ {
+  "name": "Frequence Novelas",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Generations TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCj0XcCf0nTHjM47-P9Kq48A",
+   "title": "GENERATIONS TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Gold TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCjRWflBUIQbFrxvdIQKyaOw",
+   "title": "GOLD TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Grand Cinema",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCmgU5qfqrYf1N2gm4MzRZmw",
+   "title": "Grand Cinema",
+   "verified": false
+  }
+ },
+ {
+  "name": "GRP VERATV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Gulli",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCaIcgxGFjyfZgoIaJT0s0hQ",
+   "title": "Gulli",
+   "verified": false
+  }
+ },
+ {
+  "name": "Haber61 TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Haber Global",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCtc-a9ZUIg0_5HpsPxEO7Qg",
+   "title": "Haber Global",
+   "verified": false
+  }
+ },
+ {
+  "name": "Haberturk TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "قناة حلب اليوم",
+  "cat": "سورية",
+  "cand": null
+ },
+ {
+  "name": "Halk TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCKBz3rtXs5IpStIBcvb3iLg",
+   "title": "Halk TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Histoire TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCdGr92-yGbO6oBawoDIYOrA",
+   "title": "Histoire TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Horse TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCG_g4GYSmuz2Jndj02IWbHQ",
+   "title": "Horse TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Hunat TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Ilke TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCG2Grj811WcKUn_e31aPg0g",
+   "title": "Ilke TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Inter TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC491FAYPqmesjjUyz9Zbo6A",
+   "title": "INTER TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Into Crime",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCiMlW6alimpLZuN7cjhgI8w",
+   "title": "Into Crime",
+   "verified": false
+  }
+ },
+ {
+  "name": "Ishtar TV",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UC79BOylmaN3jat-5p75pswA",
+   "title": " ISHTAR TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Italia 1",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCeTwrDrTNG1DhavUy1AJT9g",
+   "title": "ITALIA 1",
+   "verified": false
+  }
+ },
+ {
+  "name": "Iunior TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Jordan Archive",
+  "cat": "أردنية",
+  "cand": {
+   "id": "UCyb4uGrTpVVoJ4GwIvOOTbw",
+   "title": "jordan.archive",
+   "verified": false
+  }
+ },
+ {
+  "name": "Jordan Kitchen",
+  "cat": "أردنية",
+  "cand": {
+   "id": "UCR0nWkIsVCrR6OTslvNe4Yw",
+   "title": "Jordan Kitchen",
+   "verified": false
+  }
+ },
+ {
+  "name": "Jordan Tourism",
+  "cat": "أردنية",
+  "cand": {
+   "id": "UCUR-FdxycdDUQP-WO_a8h-A",
+   "title": "Jordan Tourism",
+   "verified": false
+  }
+ },
+ {
+  "name": "Juwelo",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCDavyjaeZLdV9rmbRi0jnGQ",
+   "title": "Juwelo",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal 7",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC0eqqV7viCLfcT39SphmHBQ",
+   "title": "Kanal 7",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal 7 Avrupa",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC3N6fupNJpnlrurNYg3DqfQ",
+   "title": "Kanal 7 Avrupa",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal 12",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCRAp89v-v-ayRBFt4QvY9lA",
+   "title": "Kanal 12",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal 15",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCGPUMOzZ-JO_r7Krogd3v2A",
+   "title": "Kanal 15",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal 23",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC-WlcfmOcXj_9lTfh_MbVIw",
+   "title": "Kanal 23",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal 26",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCjuWYgS_VrI_N9f6oCOPJDw",
+   "title": "Kanal 26 ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal 58",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCAXB-RrLLE_WWtN-8k5p6Gw",
+   "title": "Kanal 58",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal D Drama",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCGu9wuW5i4oWs36jwOvgMqw",
+   "title": "Kanal D Drama",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal Firat",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCXNc0H9fKAcX1x59FtBFjug",
+   "title": "KANAL FIRAT",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kanal V",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC_1Cbf6pUFETXgF4j3ybgjw",
+   "title": "Kanal V",
+   "verified": false
+  }
+ },
+ {
+  "name": "Karbala Documentary",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Kayi TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC-kbKSWZmVXri6WJ4IOFl9A",
+   "title": "Kayi TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kay TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCgWJa99bGrMhX3M-dgfQU6g",
+   "title": "KAY TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kent Turk",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCVathwUk5Nh_qUH51hB590Q",
+   "title": "KENT TURK ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kiss Kiss TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCy8I0u7ELdTtFHAu-GbObYg",
+   "title": "KISS KISS TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kocaeli TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCG8GYoi0a_5UJkru1PB9lMw",
+   "title": "Kocaeli TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Konya Olay TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCn1oa7gAL4PugxhY2KuIBXQ",
+   "title": "Konya Olay TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "دولة الكويت - الأولى",
+  "cat": "كويتية",
+  "cand": null
+ },
+ {
+  "name": "Kurd Channel",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCc0QNwrFvpUlGAkELoZv_bg",
+   "title": "Kurd Channel",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kurdsat",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCBJFKdoWYrKp6F-_hLtaDpw",
+   "title": "Kurdsat",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kurdsat News",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "LA7",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCxrPzaf2B_l6NvnmIRp5EKg",
+   "title": "La7",
+   "verified": false
+  }
+ },
+ {
+  "name": "Lalegul TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "L'altro Corriere TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCfwjwG5VzTBk4n0qJLHOGkw",
+   "title": "L'altro Corriere Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "La Nuova TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "LCI",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCewhc0fvja891XkpIPGRMxQ",
+   "title": "LCI",
+   "verified": false
+  }
+ },
+ {
+  "name": "LCP",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCoaAxWr-ZuEGgZauA_Vj1wA",
+   "title": "LCP",
+   "verified": false
+  }
+ },
+ {
+  "name": "Le Figaro TV Ile-de-France",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "L'Equipe",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCgcQKCmKg4k2Owv03sImKog",
+   "title": "L'EQUIPE",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة ليبيا الوطنية",
+  "cat": "ليبية",
+  "cand": {
+   "id": "UC0yS6zR2XZ0UOasQYI9aiEw",
+   "title": "قناة ليبيا الوطنية",
+   "verified": false
+  }
+ },
+ {
+  "name": "Life TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCjV4LsFRnOsM_qzDk15bB5Q",
+   "title": "Life TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Luxembourg Global Radio TV",
+  "cat": "أوروبية",
+  "cand": null
+ },
+ {
+  "name": "Luys TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC0NB6_TU84Pfp825A5WjsZw",
+   "title": "Luys TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "M6",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCqQlwzyqQQ5_xDhzBpAoXYA",
+   "title": "M6+",
+   "verified": false
+  }
+ },
+ {
+  "name": "M6 Music",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC0z_LrDz2YUGSbeqf6Q-d7A",
+   "title": "M6 Music",
+   "verified": false
+  }
+ },
+ {
+  "name": "Ma'an TV",
+  "cat": "فلسطينية",
+  "cand": {
+   "id": "UCvfpsyK4ZRQD_WKYDFOmy3w",
+   "title": "MA-AN TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة مهدويون",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Mangas",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Manu Chat",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UC1kJNKJcugj5Sio27qEXSGQ",
+   "title": "@Manu Chat",
+   "verified": false
+  }
+ },
+ {
+  "name": "Maria Vision Italia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCDKIEFJSYFItQt73Jti_D3A",
+   "title": "Maria Vision Italia",
+   "verified": false
+  }
+ },
+ {
+  "name": "Marjaeyat TV Arabic",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Marjaeyat TV English",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Marjaeyat TV Persian",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "MaviKaradeniz TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "مدي آن تي في",
+  "cat": "مغربية",
+  "cand": null
+ },
+ {
+  "name": "Mediaset Extra",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCz5CR0MBhDB9wlM8WBtdzuw",
+   "title": "Mediaset Extra",
+   "verified": false
+  }
+ },
+ {
+  "name": "Med.TV",
+  "cat": "أوروبية",
+  "cand": {
+   "id": "UCXjLGvcQ2z46lKjZET5JCaQ",
+   "title": "Med TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة مكملين",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC1wutNduHFnM7X9uqMb3VmA",
+   "title": "قناة مكملين",
+   "verified": false
+  }
+ },
+ {
+  "name": "Melody",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCOmW0o9gNYl-lEQ4cK4mR5Q",
+   "title": "Melody",
+   "verified": false
+  }
+ },
+ {
+  "name": "Mercan TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCZBbhq4ZD22zBPjtbAIS52A",
+   "title": "MERCAN TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "mfm",
+  "cat": "لبنانية",
+  "cand": null
+ },
+ {
+  "name": "MierschTV",
+  "cat": "أوروبية",
+  "cand": null
+ },
+ {
+  "name": "Minformo TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Minika Cocuk",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCMJIKjBx06JDpf1j7lGnOkQ",
+   "title": "minika cocuk",
+   "verified": false
+  }
+ },
+ {
+  "name": "Minika Go",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC5BKd96IX9oASVTuQGvNj-g",
+   "title": "Minika go",
+   "verified": false
+  }
+ },
+ {
+  "name": "Mixkurdy",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "Moj TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCyDjYAg7X5pNZ1fauyBEEBw",
+   "title": "Moj-tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Monaco Info",
+  "cat": "أوروبية",
+  "cand": {
+   "id": "UCwDFRbJEm_hhrBPvtRFwxUw",
+   "title": "Monaco Info",
+   "verified": false
+  }
+ },
+ {
+  "name": "MTV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCxAICW_LdkfFYwTqTHHE0vg",
+   "title": "MTV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Musawa Channel",
+  "cat": "فلسطينية",
+  "cand": null
+ },
+ {
+  "name": "MyZen TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC0ocqKXFjLgg0dPF2FG7lXA",
+   "title": "MyZen TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Nautical Channel",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCAynktV0rVQkZzEh0mojnhg",
+   "title": "Nautical Channel",
+   "verified": false
+  }
+ },
+ {
+  "name": "Nickelodeon",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC5M_h2S8Ldoc9M6f7B-_m6A",
+   "title": "Nickelodeon",
+   "verified": false
+  }
+ },
+ {
+  "name": "Nickelodeon Junior",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCG5GaTydI1K48q9OpfVAXWw",
+   "title": "Nickelodeon Junior",
+   "verified": false
+  }
+ },
+ {
+  "name": "Nicktoons",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC74bcC7aGRNz4KoRpJsJNEw",
+   "title": "Nicktoons",
+   "verified": false
+  }
+ },
+ {
+  "name": "NOVO19",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCVczAXWaBd18-nZyG7fKNUw",
+   "title": "NOVO19",
+   "verified": false
+  }
+ },
+ {
+  "name": "NRT Sport",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UC_m1W_0G17xlzWPNDfGx8dw",
+   "title": "NRT SPORT",
+   "verified": false
+  }
+ },
+ {
+  "name": "Number 1 Ask",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Number 1 Damar",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Number 1 Dance",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCiZbCySlq_JnrcfisOVZfQg",
+   "title": "number 1 dance",
+   "verified": false
+  }
+ },
+ {
+  "name": "Number 1 TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCFuDcOY-nBfFy6yZ_JePVng",
+   "title": "Number 1 TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Odeon 24",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "OlayTurk TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "عُمان تي في",
+  "cat": "عمانية",
+  "cand": null
+ },
+ {
+  "name": "Onda Novara TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Onda TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCdCC1-SQHJdlcC8Pnp37smQ",
+   "title": "Onda Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "One",
+  "cat": "أوروبية",
+  "cand": null
+ },
+ {
+  "name": "OneFM",
+  "cat": "لبنانية",
+  "cand": {
+   "id": "UCTPPX4T5LFR_Ofdwic-Oe2A",
+   "title": "oneFM",
+   "verified": false
+  }
+ },
+ {
+  "name": "One TV",
+  "cat": "لبنانية",
+  "cand": {
+   "id": "UCnDDEjh0Ert0l-smpCq9yGw",
+   "title": "One TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "P2M TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCx4ANnR2yCXs_tiryUuVZKg",
+   "title": "P2M Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Paci Contemporary Channel",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCfR4ZiMK5uexMOzrswXjR1A",
+   "title": "Paci contemporary channel",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة فلسطين اليوم الفضائية",
+  "cat": "لبنانية",
+  "cand": null
+ },
+ {
+  "name": "Palestine Edu",
+  "cat": "فلسطينية",
+  "cand": null
+ },
+ {
+  "name": "قناة فلسطين مباشر",
+  "cat": "فلسطينية",
+  "cand": null
+ },
+ {
+  "name": "Palestine Satellite Channel",
+  "cat": "فلسطينية",
+  "cand": null
+ },
+ {
+  "name": "Palestine Today",
+  "cat": "فلسطينية",
+  "cand": {
+   "id": "UCTJR6E5f8Q-6j2lQgB5nFGA",
+   "title": "Palestine Today ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Paris Premiere",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Pati TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCVx63bBjiTTqdQx0hPgkUXQ",
+   "title": "Pati TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Payam TV",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCc1QOuV4_uZYQdmWm-Ic49w",
+   "title": "Payam TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Peace TV Bangla",
+  "cat": "إماراتية",
+  "cand": {
+   "id": "UCGsET5Kcywd4TgM90exQ3NQ",
+   "title": "peace tv bangla",
+   "verified": false
+  }
+ },
+ {
+  "name": "Peace TV Chinese",
+  "cat": "إماراتية",
+  "cand": null
+ },
+ {
+  "name": "Peace TV Urdu",
+  "cat": "إماراتية",
+  "cand": {
+   "id": "UCnjo0rVhAW42rMwsykp7GWg",
+   "title": "Peace TV Urdu ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Persiana Cinema",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCO9jHA66zIDyoq5eyO5fXig",
+   "title": "Persiana Cinema",
+   "verified": false
+  }
+ },
+ {
+  "name": "Persiana Comedy",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Docs",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Family",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Fight",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Folk",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Iranian",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Junior",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Korea",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Medical",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Nostalgia",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Plus",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Series",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Travel",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Turkiye",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Persiana Vibe",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Power Dance",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCZzWNuO0zP0Z-LIif5GGu7w",
+   "title": "POWER DANCE",
+   "verified": false
+  }
+ },
+ {
+  "name": "Power Love",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "PowerTurk Akustik",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "PowerTurk Slow",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "PowerTurk Taptaze",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "PowerTurk TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCbRY9sIN0t2ObDwAepB-4KA",
+   "title": "PowerTurk TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Power TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC6sxG1hxTnnNuwGKpBLM3Ag",
+   "title": "Power TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Prime",
+  "cat": "سورية",
+  "cand": {
+   "id": "UC_zDtZY3IxchiJjTu4Vq_Zg",
+   "title": "PRIME",
+   "verified": false
+  }
+ },
+ {
+  "name": "Puissance TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCcjsIzYYd8kc2mF1OfzxtGQ",
+   "title": "Puissance TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Pulse95 Radio",
+  "cat": "إماراتية",
+  "cand": null
+ },
+ {
+  "name": "قناة قدسنا المرئية",
+  "cat": "فلسطينية",
+  "cand": null
+ },
+ {
+  "name": "Qwest TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCCTxpX9NSErcU1k1O0xcszQ",
+   "title": "Qwest TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Qwest TV Jazz & Beyond",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Radio Birikina TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Capital TiVu",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radiofreccia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCrbFT-rN68hREfsbuJsJmag",
+   "title": "RadioFreccia",
+   "verified": false
+  }
+ },
+ {
+  "name": "Radio Ibiza TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Italia Trend TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Norba TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCRcNn9QEHWbmSh823T5zRLw",
+   "title": "Radio Norba TV ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Radio Piter Pan TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Studio Delta TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Radio Zeta",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC0mwtEXzsduT3a9R_Ajyrfg",
+   "title": "Radio Zeta",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rai Sudtirol",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Rajeen TV",
+  "cat": "فلسطينية",
+  "cand": null
+ },
+ {
+  "name": "Red TV Lebanon",
+  "cat": "لبنانية",
+  "cand": null
+ },
+ {
+  "name": "Rete 4",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC-Sg6FeuhXdfjxSAa1uKepQ",
+   "title": "Rete 4",
+   "verified": false
+  }
+ },
+ {
+  "name": "RMC Decouverte",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCrLRbgaZX3LIH3q-kTkPZsQ",
+   "title": "RMC DECOUVERTE",
+   "verified": false
+  }
+ },
+ {
+  "name": "RMC Life",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UClvjtGhJTPBBfo7XU_6ntxg",
+   "title": "RMC Life",
+   "verified": false
+  }
+ },
+ {
+  "name": "RMC Story",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCH-kpxfF4TUEuGqUBj6HVRg",
+   "title": "RMC Story",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rojava TV",
+  "cat": "سورية",
+  "cand": {
+   "id": "UC3Y9TxG9H97FD7cZgOhMVDg",
+   "title": "Rojava-TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Romantica TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCrqd2i_Ny2a97vnE8aO-uUw",
+   "title": "Romantica TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Ronahi TV",
+  "cat": "سورية",
+  "cand": {
+   "id": "UCx6Dq9txYNy48TU5KipI92Q",
+   "title": "RONAHI TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "RT France",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "RTL9",
+  "cat": "أوروبية",
+  "cand": {
+   "id": "UCGGYfH3E9m4fhPJPvhAvecw",
+   "title": "RTL9",
+   "verified": false
+  }
+ },
+ {
+  "name": "RTL 102.5 Best",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RTL 102.5 Bro&Sis",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RTL 102.5 Caliente",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RTL 102.5 Disco",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RTL 102.5 Napule",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RTL 102.5 TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "RTL Gold",
+  "cat": "أوروبية",
+  "cand": {
+   "id": "UC8ci8NTlE6d3kTWKhOb7cWQ",
+   "title": "RTL Gold",
+   "verified": false
+  }
+ },
+ {
+  "name": "RTL Tele Letzebuerg",
+  "cat": "أوروبية",
+  "cand": null
+ },
+ {
+  "name": "RTL Web Radio TV",
+  "cat": "أوروبية",
+  "cand": null
+ },
+ {
+  "name": "RTV38",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCb52aHpBoWrvbHCRXMTERRg",
+   "title": "Rtv38",
+   "verified": false
+  }
+ },
+ {
+  "name": "Rudaw TV",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCXQrT8DztrsnZg15AjE_z_Q",
+   "title": "Rudaw TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة سامراء الفضائية",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCwKd9WeVtuQIOsm8LQoZFuw",
+   "title": "قناة سامراء الفضائية",
+   "verified": false
+  }
+ },
+ {
+  "name": "Saudia Radio",
+  "cat": "سعودية",
+  "cand": {
+   "id": "UCwv-WNUEj3H1KmhhNlhJGyw",
+   "title": "Saudia Radio",
+   "verified": false
+  }
+ },
+ {
+  "name": "Science & Vie TV",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "ScreamIN",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCAnwVmTT8QAS7NC3G_Bbs5Q",
+   "title": "SCREAMIN",
+   "verified": false
+  }
+ },
+ {
+  "name": "Semerkand TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCQs1WPZpS56dY-f5WPmhqVg",
+   "title": "Semerkand Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة الاقصى",
+  "cat": "فلسطينية",
+  "cand": {
+   "id": "UCtr1cfLYxaECVRAKoOzvR-A",
+   "title": "قناة الاقصى",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sercem TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC7ifH48Y7dN50QbUXBW_ARA",
+   "title": "Sercem TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Serie Club",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Shabab FM",
+  "cat": "فلسطينية",
+  "cand": null
+ },
+ {
+  "name": "شبکه آموزشی شمس",
+  "cat": "عراقية",
+  "cand": null
+ },
+ {
+  "name": "الشارقة راديو",
+  "cat": "إماراتية",
+  "cand": null
+ },
+ {
+  "name": "الشارقة تي في",
+  "cat": "إماراتية",
+  "cand": null
+ },
+ {
+  "name": "Show Turk",
+  "cat": "تركية",
+  "cand": {
+   "id": "UClw9d5hReN5UrrJe_0k5MHA",
+   "title": " show turk",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sky News عربية Vertical",
+  "cat": "إماراتية",
+  "cand": null
+ },
+ {
+  "name": "Sony One Blacklist",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Sony One Favoris",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Sony One Hits Action",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Sony One Hits Comedie",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Spacetoon Turkey",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Sportitalia",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCL3laW3wZ2fwz3kCbOHpP9A",
+   "title": "Sportitalia ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sportitalia Solocalcio",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Stereo 5 TV",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCZwsVfOm0Z5sMaSSGMv3Oiw",
+   "title": "Stereo 5 TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "StoryChannel TV",
+  "cat": "مغربية",
+  "cand": {
+   "id": "UCmsnix0Gv5T2qgHGM6yC9eA",
+   "title": "  STORYCHANNEL TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sud1ere",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCEnSXzurddtjqB-SjxBmDHw",
+   "title": "SUD1ERE",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sun RTV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCMxIvPoQ7CQj9pWmR5yypPA",
+   "title": "sun rtv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Superyacht TV",
+  "cat": "أوروبية",
+  "cand": {
+   "id": "UCYXn4bnXuCGgezmu1rs8K3A",
+   "title": "SUPERYACHT TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Syria TV",
+  "cat": "سورية",
+  "cand": {
+   "id": "UCAOEE5ATUGhXIWEfANiawNg",
+   "title": "Syria TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة التناصح الفضائية",
+  "cat": "ليبية",
+  "cand": {
+   "id": "UCm3XbT3p9o5tKivHPZITQVw",
+   "title": "قناة التناصح الفضائية",
+   "verified": false
+  }
+ },
+ {
+  "name": "Taurianova TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TBMM TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UC0y4A2Rhtq4WnvuHa4nOJhw",
+   "title": "Tbmm Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tebeo TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCwlfSq7Q3pXNOrRhmIGjthg",
+   "title": "Tebeo Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "TeleArena",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCakLmTcnkSGq8CBI5jKBCHA",
+   "title": "Telearena",
+   "verified": false
+  }
+ },
+ {
+  "name": "Telemontecarlo",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UC0wYhF79eKuPhPWBWrYhehg",
+   "title": "telemontecarlo",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tempo TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCnK7_jhvZ7MzDO1SoDFq5UA",
+   "title": "TEMPO TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Teva",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC0CCdoyIwuOYaztKS2KhBKw",
+   "title": "TEVA",
+   "verified": false
+  }
+ },
+ {
+  "name": "TF1",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCqxKPoV4Oa8K-AmFrVFPZZg",
+   "title": "TF1+",
+   "verified": false
+  }
+ },
+ {
+  "name": "TF1 Series Films",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "TFX",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCctQBPPbw76zL_69hR8_9fA",
+   "title": "TFX",
+   "verified": false
+  }
+ },
+ {
+  "name": "TGRT Haber",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCZ12Vty4-bMHCre51oo595w",
+   "title": "TGRT Haber",
+   "verified": false
+  }
+ },
+ {
+  "name": "Tivi 6",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCtJSzJYrELJqsZEqubE-uUw",
+   "title": "Tivi 6",
+   "verified": false
+  }
+ },
+ {
+  "name": "TJK TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCNLO4lpteIloZ4IKb9L2DoA",
+   "title": "TJK TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Today Radio",
+  "cat": "أوروبية",
+  "cand": null
+ },
+ {
+  "name": "Ton TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCqwju9_7Vi1P45WZcMJUqGg",
+   "title": "Ton TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Toute l'Histoire",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC_iuTGIGPWQBLGbd_TgwB-Q",
+   "title": "Toute l'Histoire",
+   "verified": false
+  }
+ },
+ {
+  "name": "Trace Brazuca",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "TRT Diyanet Cocuk",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "TRT Turk",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "الجزائر تي في",
+  "cat": "جزائرية",
+  "cand": null
+ },
+ {
+  "name": "TV3V",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCcrgZeGKMPp6prEDGtu5tpQ",
+   "title": "TV3V",
+   "verified": false
+  }
+ },
+ {
+  "name": "TV5MONDE Chefs",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "TV5Monde Europe",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "TV5Monde France Belgium Switzerland Monaco",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "TV7 Colmar",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC93bcAh9qI-iNEpoIBHA3cA",
+   "title": "TV7 Colmar",
+   "verified": false
+  }
+ },
+ {
+  "name": "TV 41",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCZQpWwwDYGS7JKdNX8CsT5Q",
+   "title": "TV 41",
+   "verified": false
+  }
+ },
+ {
+  "name": "TV 42",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCqLJnqJPR5seleAIdWrEwbg",
+   "title": "TV.42",
+   "verified": false
+  }
+ },
+ {
+  "name": "TV 264",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "TV Breizh",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "TV Campane 1",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "TV Monaco",
+  "cat": "أوروبية",
+  "cand": null
+ },
+ {
+  "name": "TV Prato",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCqTe0ZymoNisHEFRyNerf_Q",
+   "title": "TV PRATO",
+   "verified": false
+  }
+ },
+ {
+  "name": "UNews",
+  "cat": "لبنانية",
+  "cand": {
+   "id": "UC0uLgv3pDdId-CM3bbQ9xTg",
+   "title": "UNews",
+   "verified": false
+  }
+ },
+ {
+  "name": "Urfa Natik TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Ushuaia TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UC4JyNL4cq2tgrTuVaLHQZ7w",
+   "title": "Ushuaia Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Value 24 TV",
+  "cat": "إيطالية",
+  "cand": null
+ },
+ {
+  "name": "Van 65 TV",
+  "cat": "تركية",
+  "cand": null
+ },
+ {
+  "name": "Vatican Media",
+  "cat": "أوروبية",
+  "cand": {
+   "id": "UCGcjp6bbJiCMeonH-UjHw5Q",
+   "title": "Vatican Media",
+   "verified": false
+  }
+ },
+ {
+  "name": "Vav TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCmMPdW0rtbEI_XyIsMlMnqg",
+   "title": "Vav TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "ViaMatele",
+  "cat": "فرنسية",
+  "cand": null
+ },
+ {
+  "name": "Vosges TV",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCsMDkObzo9TFBt-QbH-HK4A",
+   "title": "Vosges TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "W9",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCRpM3yXo53-Ko13G4lKavZg",
+   "title": "W9",
+   "verified": false
+  }
+ },
+ {
+  "name": "Waar TV",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCtDrgz3TlSW4DkK9deZWuRQ",
+   "title": "WAAR TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "وتر راديو",
+  "cat": "إماراتية",
+  "cand": null
+ },
+ {
+  "name": "Wattan TV",
+  "cat": "فلسطينية",
+  "cand": {
+   "id": "UCOSmSDgdMTbQLGZY12-Eb1w",
+   "title": "wattan TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة ولات",
+  "cat": "سورية",
+  "cand": null
+ },
+ {
+  "name": "Zarok TV",
+  "cat": "تركية",
+  "cand": {
+   "id": "UCVziQcxiRGoWpjpT9Lv16Qw",
+   "title": "Zarok TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "zenith",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCwBh4mBv-QrIynWxCj-8AVw",
+   "title": "zenith",
+   "verified": false
+  }
+ },
+ {
+  "name": "RIK Sat",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Star",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UC7BY65DRvOBBQC91RrrkiQg",
+   "title": "Star!",
+   "verified": false
+  }
+ },
+ {
+  "name": "Star International",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCu31M8ISJy9pr6PosATSGzQ",
+   "title": "Star International",
+   "verified": false
+  }
+ },
+ {
+  "name": "Open TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCjH1E4PKH7D8q9LbFqZk1fA",
+   "title": "Open TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Alert",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCaMZj-9oeYmpJcwHr85QnVA",
+   "title": "ALERT",
+   "verified": false
+  }
+ },
+ {
+  "name": "Vergina",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UChimHJwm9bal6vwX-Fnn6zQ",
+   "title": "Vergina",
+   "verified": false
+  }
+ },
+ {
+  "name": "Ionian Channel",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCnrPeh5L5g1FjJWWc8M7BOQ",
+   "title": "Ionian Channel",
+   "verified": false
+  }
+ },
+ {
+  "name": "Lepanto",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCY8G4qJvEhU3uKHQL8dZ7Xg",
+   "title": "Lepanto",
+   "verified": false
+  }
+ },
+ {
+  "name": "Lychnos",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCOpetd8qUBNGSddoECmc_pA",
+   "title": "Lychnos",
+   "verified": false
+  }
+ },
+ {
+  "name": "Epsilon",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCEj9Cy0by5if_4QZB2OggHQ",
+   "title": "Epsilon",
+   "verified": false
+  }
+ },
+ {
+  "name": "Astra",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCmFTVZRqQ3B6DrSGZgNywxQ",
+   "title": "Astra",
+   "verified": false
+  }
+ },
+ {
+  "name": "TRT",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Acheloos",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCkU0bHiJDsDHVg-FD6BlJVw",
+   "title": "Acheloos",
+   "verified": false
+  }
+ },
+ {
+  "name": "Corfu",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCePvKfOdr5J4_WPm9Oj4VvA",
+   "title": "Corfu 🇬🇷 ",
+   "verified": false
+  }
+ },
+ {
+  "name": "Center TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCKNutS-OMuFHCYPJ1PLZaTA",
+   "title": "Center TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kriti 1",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCKz4MSDlD3y3iRxEFFvVSsg",
+   "title": "Kriti 1",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kriti TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCfm5DtaF-uKoQsoyLSNB1cg",
+   "title": "Kriti tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "NEA",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCW7CJEZXOAwyYYDqK3bcjHQ",
+   "title": "Nea 🔪",
+   "verified": false
+  }
+ },
+ {
+  "name": "Syros TV1",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCbr37RAyI70FJci5ClDbc9g",
+   "title": "Syros TV1",
+   "verified": false
+  }
+ },
+ {
+  "name": "City TV Ⓢ",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "الجزائرية الأولى",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "Aigaio TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCBgdBT7OKAQTX_jQu2TWltw",
+   "title": "Aigaio Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Alfa Dramas",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Alpha TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCpVqyku98A5Qlm9oCEZcTgw",
+   "title": "ALPHA TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Baraza TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UC1-zy4m5BqJfu2ePfM6eKQQ",
+   "title": "BARAZA TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Baraza TV Deep House",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Baraza TV Relaxing",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Blue Sky TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCRI0A9r7rXf37d0N_vv4WPQ",
+   "title": "Blue Sky Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "BRT 1",
+  "cat": "قبرصي ٣٩",
+  "cand": {
+   "id": "UCf4AhYjrir-O-xNB6Zp1Ptw",
+   "title": "brt 1",
+   "verified": false
+  }
+ },
+ {
+  "name": "Channel 8",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCyiCoV4uQyjfhdu3EmQpJEg",
+   "title": "Channel 8",
+   "verified": false
+  }
+ },
+ {
+  "name": "Choice",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCTQzrX1qWkeTNTuvEbjdUqw",
+   "title": "Choice",
+   "verified": false
+  }
+ },
+ {
+  "name": "Code Fashion TV",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "Code Health TV",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "Ecclesia TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCjFVrPbuZta9SNqsmbhTxyw",
+   "title": "Ecclesia Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "Egnatia TV",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Ellinikos FM",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "ENA Channel",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UC9YgT3soLEFFVjkLTnl7YeA",
+   "title": "Ena Channel",
+   "verified": false
+  }
+ },
+ {
+  "name": "Epiloges TV",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "ERT Cosmos",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "ERT News",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCpwfJYeCRVkVXPx-8_BsBsg",
+   "title": "ERT News",
+   "verified": false
+  }
+ },
+ {
+  "name": "Faros TV2",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Gnomi TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCQr6pIUbChoBLQ2lm0AED7g",
+   "title": "Gnomi TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Hellenic Parliament TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UC-rbkri30QnGq9Qh-vKbxWA",
+   "title": "Hellenic Parliament TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Hope Channel Bulgaria",
+  "cat": "بلغارية",
+  "cand": {
+   "id": "UCWOBuOb3giwfz5sRfH5fkAw",
+   "title": "Hope Channel Bulgaria",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kontra Channel",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCkxZ5yUZFf1Vogm-scZM51A",
+   "title": "Kontra Channel",
+   "verified": false
+  }
+ },
+ {
+  "name": "Kos TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCwSVC7ZXD9vTvnPiVL7GVpw",
+   "title": "Kos TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Live 7 TV",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "Magic TV",
+  "cat": "بلغارية",
+  "cand": {
+   "id": "UCEoU1o3LYbA5UJvH3DYclZA",
+   "title": "Magic TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Middle East TV",
+  "cat": "قبرصي ٣٩",
+  "cand": {
+   "id": "UCCTQiXYZkfreUVRHq2YmzZw",
+   "title": "Middle East TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Nea TV",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Omega Channel",
+  "cat": "قبرصي ٣٩",
+  "cand": {
+   "id": "UC7favMDcc4IBo9EIgsdO42Q",
+   "title": "OMEGA CHANNEL",
+   "verified": false
+  }
+ },
+ {
+  "name": "One Channel",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCjJW-d040c43vqNbGiyKxEQ",
+   "title": "ONE CHANNEL",
+   "verified": false
+  }
+ },
+ {
+  "name": "Panik TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCuP6COIdMz1jadSJNsE6ibg",
+   "title": "PANIK TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Pella TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCh2RAgPxLpaSuqIep0GkF8w",
+   "title": "Pella TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Pronews TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCLekxHQGF2Hen9imdgU4oAg",
+   "title": "Pronews TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Real Music TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCtSXHPDVsyTua9aIkpB0FYw",
+   "title": "Real Music TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sat 7 Arabic",
+  "cat": "قبرصي ٣٩",
+  "cand": {
+   "id": "UCX0C3SWbX9Fz-tmH9JI58MQ",
+   "title": "SAT-7 ARABIC",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sat 7 Kids",
+  "cat": "قبرصي ٣٩",
+  "cand": {
+   "id": "UCamhL0P40DSU7AIsjD7fg8A",
+   "title": "SAT-7 KIDS",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sat 7 Pars",
+  "cat": "قبرصي ٣٩",
+  "cand": {
+   "id": "UC1ZcrBs7N7h9N4HAda-TzkA",
+   "title": "sat 7 pars",
+   "verified": false
+  }
+ },
+ {
+  "name": "Sat 7 Turk",
+  "cat": "قبرصي ٣٩",
+  "cand": null
+ },
+ {
+  "name": "Sigma TV",
+  "cat": "قبرصي ٣٩",
+  "cand": {
+   "id": "UCIv8T6uoU9IuzkjB8yJDXCg",
+   "title": "Sigma TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "Star Channel International",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Star Kentrikis Elladas",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "Super Toons",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "The Voice",
+  "cat": "بلغارية",
+  "cand": {
+   "id": "UCpdK1NLHxEUGXc1gq2NxkTw",
+   "title": "The Voice",
+   "verified": false
+  }
+ },
+ {
+  "name": "This is Bulgaria HD",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "Tiankov Folk",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "Tiankov Orient Folk",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "Top Channel",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "TV 100",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UC9Iijox2yrmiyW-rV0Hn_sg",
+   "title": "TV-100",
+   "verified": false
+  }
+ },
+ {
+  "name": "TV Creta",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "TV Rodopi",
+  "cat": "يونانية",
+  "cand": null
+ },
+ {
+  "name": "TV Spravedliva Bulgariya",
+  "cat": "بلغارية",
+  "cand": null
+ },
+ {
+  "name": "Zougla TV",
+  "cat": "يونانية",
+  "cand": {
+   "id": "UCjysh2k8Bm5y5CRvA4rvv2Q",
+   "title": "Zougla TV",
+   "verified": false
+  }
+ },
+ {
+  "name": "قناة زاكروس الفضائية",
+  "cat": "عراقية",
+  "cand": {
+   "id": "UCc885g2CytczdyEotUOjNdg",
+   "title": "قناة زاكروس الفضائية",
+   "verified": false
+  }
+ },
+ {
+  "name": "Espansione Tv",
+  "cat": "إيطالية",
+  "cand": {
+   "id": "UCkIrfcrdlS7lwUcWClUbhow",
+   "title": "Espansione Tv",
+   "verified": false
+  }
+ },
+ {
+  "name": "CGTN Français",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCcfLuU0NFT0ZRoQy4jk6GdA",
+   "title": "CGTN Français",
+   "verified": false
+  }
+ },
+ {
+  "name": "CNews",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCXKJrYczY2_fJEZgFPGY0HQ",
+   "title": "CNEWS",
+   "verified": false
+  }
+ },
+ {
+  "name": "كويت الأخبار",
+  "cat": "كويتية",
+  "cand": null
+ },
+ {
+  "name": "T18",
+  "cat": "فرنسية",
+  "cand": {
+   "id": "UCGHPgsRkUnvBDPMiWMPCO6A",
+   "title": "T18",
+   "verified": false
+  }
+ }
+]
